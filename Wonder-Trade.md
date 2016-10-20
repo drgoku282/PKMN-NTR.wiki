@@ -4,7 +4,6 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 # Usage
 
 1. Start PKMN-NTR with InputRedirection as normal.
-2. Test the remote input using the Controls tab.
 3. Determine the Pokémon that will be Wonder Traded, you'll need their box, slot and the amount of Pokémon that will be sent.
 4. Open the PSS menu, identify the screen where the Wonder Trade button can be pressed. See the picture below for reference.
 5. In the Wonder Trade tab, fill the data.
@@ -17,10 +16,9 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 # Notes
 
 - **This bot is in early stages so it might break at any moment, keep an eye on the screen**
-- The bot is time-based, so inputs might get lost sometimes, breaking the bot.
 - Using a New 3DS and enabling the faster processor speed with the L2 cache can reduce the probability of bot breaking.
 - This bot will assume that you've unlocked all 31 boxes on your game. If you haven't, unlock Box 30 and avoid giving the bot instructions for trading Pokémon from that box.
-- If you press the "Disconnect" button while the bot is running, the application might crash, don't worry, this is unharmful, just start the application again.
+- Empty spaces will be skipped by the application but still counted towards the total.
 
 # Untested features
 - Handling of "No trade partner was found..." message.
