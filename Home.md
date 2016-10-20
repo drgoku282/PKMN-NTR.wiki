@@ -18,7 +18,7 @@ This fork of PKMN-NTR has scripts to perform certain actions in the game without
 
 ### Instructions for all bots and Remote Controls
 
-1. Download the InputRedirection CIA from [https://github.com/Kazo/InputRedirection/releases](here). Any other fork of the application should work.
+1. Download the InputRedirection CIA from [here](https://github.com/Kazo/InputRedirection/releases). Any other fork of the application should work.
 2. Install the CIA.
 3. Start NTR mode.
 4. Enable debugger.
