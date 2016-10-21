@@ -15,10 +15,11 @@ This fork of PKMN-NTR has scripts to perform certain actions in the game without
 - **Read each bot wiki page before using them.**
 - To stop a bot immediately you can close the application or press the Home Button on your 3DS, the former works better.
 - Pressing the "Disconnect" button will block outgoing instructions to the 3DS, but it will not stop the bot, this may crash the application without consequences, to resume, just start the application again.
+- When PKMN-NTR is running you won't be able to use other applications that depends on the NTR debugger like Cheats, Video Streaming, the InputRedirection PC client or other NTR clients.
 
 ### Instructions for all bots and Remote Controls
 
-1. Download the InputRedirection CIA from [here](https://github.com/Kazo/InputRedirection/releases). Any other fork of the application should work.
+1. Download the InputRedirection CIA from [here](https://github.com/Kazo/InputRedirection/releases). Any other fork of the application should work. The PC client is not needed.
 2. Install the CIA.
 3. Start NTR mode.
 4. Enable debugger.
