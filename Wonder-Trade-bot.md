@@ -14,19 +14,13 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 # Notes
 
-- **This bot is in early stages so it might break at any moment, keep an eye on the screen**
-- Using a New 3DS and enabling the faster processor speed with the L2 cache can reduce the probability of bot breaking.
 - This bot will assume that you've unlocked all 31 boxes on your game. If you haven't, unlock Box 30 and avoid giving the bot instructions for trading Pokémon from that box.
 - Empty spaces will be skipped by the application but still counted towards the total.
 
 ## Untested features
 - Handling of "No trade partner was found..." message.
-- Handling of received Pokémon that evolves after the trade.
 
 ## Known issues
 The bot will break in the following situations:
 
-- It loses the timing for button/screen inputs due random lag/saving time/Wi-Fi traffic. Can't be fixed until a way to read the screen is found.
-- The bot tries to send a un-tradeable Pokémon, including eggs, hacked and event Pokémon. Can't be fixed until a way to read the screen is found.
-- The received pokémon is a Clamperl holding a Deep Sea Scale. Deep Sea Tooth is handled. Will be fixed on a future release.
-- You trade a Shelmet or a Karrablast for the other one. Will be fixed on a future release.
+- Communication errors.
