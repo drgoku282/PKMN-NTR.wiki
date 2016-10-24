@@ -15,7 +15,7 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
 
 # Notes
 
-- **This bot is in early stages so it might break at any moment, keep an eye on the screen**
+- **Currently, this only works in ORAS**
 - You can filter pokémon by Nature, Hidden Power type, IV's and Shininess.
 - If you don't care about Nature or Hidden Power, leave it blank.
 - The IVs represent the minimum desired value for that IV, for example if you set it to 0, all values will pass, if you set it to 30, only pokémon with an IV of 30 or 31 will pass.
@@ -29,11 +29,9 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
     - And the Pokémon is not shiny: Check the other filters, then decide if soft-reset.
 - Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process.
 
-
 ## Untested features
 
-- Shiny Pokémon detection. An in-game test relies in luck, an user in GBATemp has reported that the bot stops correctly when finding a shiny pokémon and the Shiny checkbox is not active.
+- None, so far.
 
 ## Known issues
-- The bot might do additonal "A" button presses, for safety, make sure the first move of the Pokémon that is going to be sent to the battle is a non-damaging move.
-- Sometimes the game fails to recognize the soft-reset command and the battle will go on for a couple of turns, as long the game keeps receiving "A" button presses, the soft-reset will happen sooner or later.
+- The loading of the game it's still time-based, because the reconnection is moved after the game is loaded.
