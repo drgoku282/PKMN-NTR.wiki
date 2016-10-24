@@ -13,6 +13,14 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
 ![Mirage Spot Pokémon](http://www.serebii.net/omegarubyalphasapphire/uxie-ow.jpg)
 ![PSS Menu 2](http://cdn.bulbagarden.net/upload/a/a2/PSS_menu_2.jpg)
 
+## Types of soft-reset
+
+- Mirage Spot: Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia.
+- Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias (OR), Latios (AS). **Not yet implemented**
+- Walk: Regigigas, Lugia, Ho-Oh. **Not yet implemented**
+- Sky: Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. **Not yet implemented**
+- Southern Island: Latias (AS), Latios (OR). **Not yet implemented**
+
 # Notes
 
 - **Currently, this only works in ORAS**
