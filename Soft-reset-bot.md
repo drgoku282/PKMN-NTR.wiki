@@ -16,14 +16,13 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
 ## Types of soft-reset
 
 - Mirage Spot: Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia.
-- Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias (OR), Latios (AS). **Not yet implemented**
+- Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias (OR), Latios (AS).
 - Walk: Regigigas, Lugia, Ho-Oh. **Not yet implemented**
 - Sky: Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. **Not yet implemented**
 - Southern Island: Latias (AS), Latios (OR). **Not yet implemented**
 
 # Notes
 
-- **Currently, this only works in ORAS**
 - You can filter pokémon by Nature, Hidden Power type, IV's and Shininess.
 - If you don't care about Nature or Hidden Power, leave it blank.
 - The IVs represent the minimum desired value for that IV, for example if you set it to 0, all values will pass, if you set it to 30, only pokémon with an IV of 30 or 31 will pass.
