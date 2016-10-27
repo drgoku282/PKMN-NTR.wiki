@@ -18,7 +18,7 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 
 - **Mirage Spot:** Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
 - **Regular:** Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias, Latios. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
-- **Event:** Any pokémon that the Mystery Gift Lady gives to you. _Before starting:_ Make sure you're in front of the Lady at the Pokémon Center, also you must only have one pokémon in your party. The bot will reset the game (soft-reset #0) immediately after disabling PSS for due the mechanics of the party data.
+- **Event:** Any pokémon that the Mystery Gift Lady gives to you. _Before starting:_ Make sure you're in front of the Lady at the Pokémon Center, also you must only have one pokémon in your party. The bot will reset the game (soft-reset #0) immediately after disabling PSS for initializing the the party data in the RAM, so the received event is always in the same position.
 - **Walk:** Regigigas, Lugia, Ho-Oh. _Not yet implemented._
 - **Sky:** Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. _Not yet implemented._
 
@@ -37,7 +37,7 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
   - If the checkbox is not active.. (Means Don't care)
     - And the Pokémon is shiny: The bot will stop regardless of the other filters.
     - And the Pokémon is not shiny: Check the other filters, then decide if soft-reset.
-- Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process.
+- Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process for non-event pokémon.
 
 ## Untested features
 
