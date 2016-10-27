@@ -18,7 +18,7 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 - Empty spaces will be skipped by the application but still counted towards the total.
 
 ## Untested features
-- Handling of "No trade partner was found..." message.
+- Nothing, so far.
 
 ## Known issues
 The bot will break in the following situations:
