@@ -3,24 +3,24 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 # Usage
 
 1. Start PKMN-NTR with InputRedirection as normal.
-2. Put your character in front of the battle you want to trigger.
+2. Put your character in front of the encounter you want to trigger.
 3. Open the PSS menu, identify the screen where the PSS Settings button can be pressed. See the pictures below for reference.
 4. Input the filters that will determine a soft-reset.
 5. Press the Run button.
 6. The bot will activate the battle and soft-reset if the pokémon does not comply with the selected filters.
 7. Wait until a soft-reset produces the desired pokémon.
+8. If the bot breaks (except for black screen issue) you can resume the bot by skipping the "Disable PSS" section and will trigger the encounter automatically).
 
 ![Mirage Spot Pokémon](http://www.serebii.net/omegarubyalphasapphire/uxie-ow.jpg)
 ![PSS Menu 2](http://cdn.bulbagarden.net/upload/a/a2/PSS_menu_2.jpg)
 
 ## Types of soft-reset
 
-- Mirage Spot: Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia.
-- Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias (OR), Latios (AS).
-- Event: Any pokémon that the Mystery Gift Lady gives to you.
-- Walk: Regigigas, Lugia, Ho-Oh. **Not yet implemented**
-- Sky: Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. **Not yet implemented**
-- Southern Island: Latias (AS), Latios (OR). **Not yet implemented**
+- **Mirage Spot:** Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
+- **Regular:** Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias, Latios. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
+- **Event:** Any pokémon that the Mystery Gift Lady gives to you. _Before starting:_ Make sure you're in front of the Lady at the Pokémon Center, also you must only have one pokémon in your party. The bot will reset the game (soft-reset #0) immediately after disabling PSS for due the mechanics of the party data.
+- **Walk:** Regigigas, Lugia, Ho-Oh. _Not yet implemented._
+- **Sky:** Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. _Not yet implemented._
 
 # Notes
 
@@ -44,5 +44,5 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 - None, so far.
 
 ## Known issues
+- **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
 - The loading of the game it's still time-based, because the reconnection is moved after the game is loaded.
-- This bot may break at random in a black screen after a soft-reset, this problem seems to be from NTR itself and can't be fixed.
