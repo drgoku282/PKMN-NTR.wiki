@@ -41,7 +41,7 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 
 ## Untested features
 
-- None, so far.
+- Nothing, so far.
 
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
