@@ -1,4 +1,4 @@
-This script will trigger a battle against a Legendary Pokémon and soft-reset the game when it does not comply with a set or user selected characteristics such as Nature or IV's.
+This script will trigger a battle against a Legendary Pokémon or talk to the Mystery Gift lady and soft-reset the game when the found pokémon it does not comply with a set or user selected characteristics such as Nature or IV's.
 
 # Usage
 
@@ -17,16 +17,19 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
 
 - Mirage Spot: Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia.
 - Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias (OR), Latios (AS).
+- Event: Any pokémon that the Mystery Gift Lady gives to you.
 - Walk: Regigigas, Lugia, Ho-Oh. **Not yet implemented**
 - Sky: Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. **Not yet implemented**
 - Southern Island: Latias (AS), Latios (OR). **Not yet implemented**
 
 # Notes
 
-- You can filter pokémon by Nature, Hidden Power type, IV's and Shininess.
-- If you don't care about Nature or Hidden Power, leave it blank.
+- You can filter pokémon by Nature, Hidden Power type, IV's, Ability, Gender and Shininess.
+- If you don't care about Nature, Ability or Hidden Power, leave it blank.
+- The gender is controlled by the button located right of the Nature field, you can click it to toggle between male / female and any gender.
 - The IVs represent the minimum desired value for that IV, for example if you set it to 0, all values will pass, if you set it to 30, only pokémon with an IV of 30 or 31 will pass.
 - Be careful when using the Hidden Power and the IV feature at the same time, for example, don't ask for all stats having a IV of 31 and a Hidden Power other than Dark. Other example: Ask for Hidden Power Fighting when the Pokémon has three IV's set to 31. As these conditions are impossible to met, the bot will soft reset endlessly until you stop it.
+- When using the event mode, be careful with your requests, most event pokémon has its Shininess defined in the Wonder Card, this also applies sometimes for all other fields, check the event information before starting.
 - The Shiny checkbox will alter the behavior of the filters:
   - If the checkbox is active... (Means Required)
     - And the Pokémon is shiny: Check the other filters, then decide if soft-reset.
@@ -42,3 +45,4 @@ This script will trigger a battle against a Legendary Pokémon and soft-reset th
 
 ## Known issues
 - The loading of the game it's still time-based, because the reconnection is moved after the game is loaded.
+- This bot may break at random in a black screen after a soft-reset, this problem seems to be from NTR itself and can't be fixed.
