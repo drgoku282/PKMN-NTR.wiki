@@ -5,8 +5,9 @@ This script will start producing eggs from the day care and depositing them in t
 2. Deposit the parent pokémon in the Day Care.
 3. Stand in front (ORAS) / right (XY) of the Day Care Man. See the pictures below for reference.
 4. Select a mode and input the necessary information.
-5. Press the Run button.
-6. Wait until the bot finishes.
+5. If you are breeding in ORAS, and changed the position of the Organize Boxes with Lanette, change it on the program (Make sure Top is checked). Also select the appropriate Day Care which will be used. XY players can ignore these settings.
+6. Press the Run button.
+7. Wait until the bot finishes.
 
 ![XY Daycare](http://i.imgur.com/Rdfz740.png) ![ORAS Daycare 1](http://i.imgur.com/JcbKlsu.png) ![ORAS Daycare 2](http://i.imgur.com/4txXHyO.png)
 
