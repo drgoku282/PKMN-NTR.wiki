@@ -16,6 +16,7 @@ This fork of PKMN-NTR has scripts to perform certain actions in the game without
 - To stop a bot immediately you can close the application or press the Home Button on your 3DS, the former works better.
 - Pressing the "Disconnect" button will block outgoing instructions to the 3DS, but it will not stop the bot, this may crash the application without consequences, to resume, just start the application again.
 - When PKMN-NTR is running you won't be able to use other applications that depends on the NTR debugger like Cheats, Video Streaming, the InputRedirection PC client or other NTR clients.
+- After a bot stop, if your 3DS buttons and/or touch screen doesn't work, just send any command from the Controls tab to fix them.
 
 ### Instructions for all bots and Remote Controls
 
