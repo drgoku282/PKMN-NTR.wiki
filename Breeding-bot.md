@@ -20,6 +20,7 @@ This script will start producing eggs from the day care and depositing them in t
 
 # Notes
 
+- After a bot stop, if your 3DS buttons and/or touch screen doesn't work, just send any command from the Controls tab to fix them.
 - In all modes you can select a maximum number of eggs to produce.
 - Make sure you have enough space to deposit these eggs. The program will skip non-empty spaces and deposit the egg in the next available empty space.
 - The bot will assume you have unlocked all 31 boxes in the PC.
