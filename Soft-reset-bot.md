@@ -23,20 +23,6 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 - **Sky:** Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. _Not yet implemented._
 
 # Notes
-
-- You can filter pokémon by Nature, Hidden Power type, IV's, Ability, Gender and Shininess.
-- If you don't care about Nature, Ability or Hidden Power, leave it blank.
-- The gender is controlled by the button located right of the Nature field, you can click it to toggle between male / female and any gender.
-- The IVs represent the minimum desired value for that IV, for example if you set it to 0, all values will pass, if you set it to 30, only pokémon with an IV of 30 or 31 will pass.
-- Be careful when using the Hidden Power and the IV feature at the same time, for example, don't ask for all stats having a IV of 31 and a Hidden Power other than Dark. Other example: Ask for Hidden Power Fighting when the Pokémon has three IV's set to 31. As these conditions are impossible to met, the bot will soft reset endlessly until you stop it.
-- When using the event mode, be careful with your requests, most event pokémon has its Shininess defined in the Wonder Card, this also applies sometimes for all other fields, check the event information before starting.
-- The Shiny checkbox will alter the behavior of the filters:
-  - If the checkbox is active... (Means Required)
-    - And the Pokémon is shiny: Check the other filters, then decide if soft-reset.
-    - And the Pokémon is not shiny: Soft-reset.
-  - If the checkbox is not active.. (Means Don't care)
-    - And the Pokémon is shiny: The bot will stop regardless of the other filters.
-    - And the Pokémon is not shiny: Check the other filters, then decide if soft-reset.
 - Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process for non-event pokémon.
 
 ## Untested features
