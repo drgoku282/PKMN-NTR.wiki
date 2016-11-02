@@ -24,6 +24,7 @@ This script will start producing eggs from the day care and depositing them in t
 - In all modes you can select a maximum number of eggs to produce.
 - Make sure you have enough space to deposit these eggs. The program will skip non-empty spaces and deposit the egg in the next available empty space.
 - The bot will assume you have unlocked all 31 boxes in the PC.
+- In the Simple and Filter modes, you can have a list of the ESV's produced by the program by checking "Read ESV after deposit"
 - Remember to use the Destiny Knot and Everstone for quicker results if using filters. Also remember that the chance of getting eggs increases if you have the Oval Charm, or breed pokémon with different OT's.
 
 ## Untested features.
