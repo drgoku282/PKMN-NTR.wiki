@@ -15,18 +15,23 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 ![PSS Menu 2](http://cdn.bulbagarden.net/upload/a/a2/PSS_menu_2.jpg)
 
 ## Types of soft-reset
-
-- **Mirage Spot:** Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Kyurem, Raikou, Entei, Suicune, Cresselia. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
-- **Regular:** Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres. Groudon, Kyogre, Regirock, Regice, Registeel, Rayquaza, Deoxys (in Sky Pillar), Latias, Latios. _Before starting:_ Make sure you're in front of the hole. Also check your items and lead pokémon before starting.
+- **Mirage Spot:** Heatran, Uxie, Mesprit, Azelf, Cobalion, Terrakion, Virizion, Reshiram, Zekrom, Raikou, Entei, Suicune, Cresselia. _Before starting:_ Make sure you're in front of the hole.
+- **Regular:** Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres, Mewtwo, Regirock, Regice, Registeel, Deoxys (in Sky Pillar), Latios (Eon Ticket), Latias (Eon Ticket). _Before starting:_ Make sure you're in front of the pokémon.
 - **Event:** Any pokémon that the Mystery Gift Lady gives to you. _Before starting:_ Make sure you're in front of the Lady at the Pokémon Center, also you must only have one pokémon in your party. The bot will reset the game (soft-reset #0) immediately after disabling PSS for initializing the the party data in the RAM, so the received event is always in the same position.
-- **Walk:** Regigigas, Lugia, Ho-Oh. _Not yet implemented._
+- **Groudon/Kyogre**: Only rematch is supported. _Before starting:_ The PokéNav doesn't work in the area where they are located, so you need to manually disable the PSS communications, walk in fron of the legendary pokémon and save the game.
+- **Walk:** Regigigas, Lugia, Ho-Oh. _Before starting:_ You need to walk foward one step to start the battle, make sure you're on the right position.
 - **Sky:** Dialga, Palkia, Giratina, Tornadus, Thundurus, Landorus. _Not yet implemented._
 
 # Notes
 - Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process for non-event pokémon.
 
 ## Untested features
-- Handle of certain legendary pokémon, not all pokémon have been tested.
+- Handle of certain legendary pokémon, not all pokémon have been tested:
+  - Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres, Rayquaza, Latios (Eon Ticket), Latias (Eon Ticket).
+  - Mirage Spot: Cresselia
+  - Step: Regigigas, Ho-Oh.
+- Unsupported pokémon:
+  - All these pokémon in main story: Latios, Latias, Groudon, Kyogre, Deoxys.
 
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
