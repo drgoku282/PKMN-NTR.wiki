@@ -15,7 +15,7 @@ This script will start producing eggs from the day care and depositing them in t
 ## Modes
 1. **Simple:** This mode will start producing the selected amount of eggs and ignore any other filters.
 2. **Filter:** This mode produces eggs until one matches all the selected [filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
-3. **ESV/TSV:** This mode produces eggs until it finds an egg whose ESV matches with list of TSV previously defined.
+3. **ESV/TSV:** This mode produces eggs until it finds an egg whose ESV matches with a list of TSV previously defined.
 
 # Notes
 - After a bot stop, if your 3DS buttons and/or touch screen doesn't work, just send any command from the Controls tab to fix them.
