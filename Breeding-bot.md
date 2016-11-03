@@ -13,18 +13,17 @@ This script will start producing eggs from the day care and depositing them in t
 ![XY Daycare](http://i.imgur.com/eXhb3ez.png) ![ORAS Daycare 1](http://i.imgur.com/JcbKlsu.png) ![ORAS Daycare 2](http://i.imgur.com/4txXHyO.png)
 
 ## Modes
-
 1. **Simple:** This mode will start producing the selected amount of eggs and ignore any other filters.
 2. **Filter:** This mode produces eggs until one matches all the selected [filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
-3. **TSV:** This mode produces eggs until it finds an egg whose ESV matches with list of TSV previously defined. _Not yet implemented._
+3. **ESV/TSV:** This mode produces eggs until it finds an egg whose ESV matches with list of TSV previously defined.
 
 # Notes
-
 - After a bot stop, if your 3DS buttons and/or touch screen doesn't work, just send any command from the Controls tab to fix them.
 - In all modes you can select a maximum number of eggs to produce.
 - Make sure you have enough space to deposit these eggs. The program will skip non-empty spaces and deposit the egg in the next available empty space.
 - The bot will assume you have unlocked all 31 boxes in the PC.
-- In the Simple and Filter modes, you can have a list of the ESV's produced by the program by checking "Read ESV after deposit". You can save it in a file called "ESVlist.csv" located inside the "Bot" folder
+- In the Simple and Filter modes, you can have a list of the ESV's produced by the program by checking "Read ESV after deposit". You can save it in a file called "ESVlist.csv" located inside the "Bot" folder.
+- To use the ESV/TSV feature, input the desired TSV to find in the numeric box and click the "Add" button for moving it to the list. You can save or load the list in/from a file called "TSVlist.csv" located inside the "Bot" folder.
 - Remember to use the Destiny Knot and Everstone for quicker results if using filters. Also remember that the chance of getting eggs increases if you have the Oval Charm, or breed pokémon with different OT's.
 
 ## Untested features.
