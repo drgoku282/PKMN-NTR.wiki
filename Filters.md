@@ -14,6 +14,7 @@ If you want to keep your current filters and use them later, you can press the S
 - The IVs represent the minimum desired value for that IV, for example if you set it to 0, all values will pass, if you set it to 30, only pokémon with an IV of 30 or 31 will pass.
 - Be careful when using the Hidden Power and the IV feature at the same time, for example, don't ask for all stats having a IV of 31 and a Hidden Power other than Dark. Other example: Ask for Hidden Power Fighting when the Pokémon has three IV's set to 31. As these conditions are impossible to met, the bot will soft reset endlessly until you stop it.
 - Also make sure the Gender / Ability / etc. is possible to obtain.
+- You can use the Perfect IV field to set a minimum amount of IVs that must have a value of 31.
 - When using filters with the soft-reset bot, be careful with your requests, most event pokémon has its Shininess defined in the Wonder Card, this also applies sometimes for all other fields, check the event information before starting.
 
 # Example
