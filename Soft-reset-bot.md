@@ -5,7 +5,7 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 1. Start PKMN-NTR with InputRedirection as normal.
 2. Put your character in front of the encounter you want to trigger.
 3. Open the PSS menu, identify the screen where the PSS Settings button can be pressed. See the pictures below for reference.
-4. Input the filters that will determine a soft-reset.
+4. In the Soft-reset tab, click on the "Load filter set button", and select a previously created filter set..
 5. Press the Run button.
 6. The bot will activate the battle and soft-reset if the pokémon does not comply with the selected filters.
 7. Wait until a soft-reset produces the desired pokémon.
