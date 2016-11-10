@@ -12,6 +12,7 @@ If you want to remove a filter in the list, click the first cell (left to the Sh
 # Notes
 - Always leave the gender field blank when the pokémon is genderless.
 - Be careful when using the Hidden Power and the IV feature at the same time, for example, don't ask for all stats having a IV of 31 and a Hidden Power other than Dark. Another example: Ask for Hidden Power Fighting when the Pokémon has three IV's set to 31. As these conditions are impossible to met, the bot will continue endlessly until you stop it.
+- Even and Odd logic ignores the value entered for in the IV filters.
 - Also make sure the Gender / Ability / etc. is possible to obtain.
 - When using filters with the soft-reset bot, be careful with your requests, most event pokémon has its Shininess defined in the Wonder Card, this also applies sometimes for all other fields, check the event information before starting.
 - The filters are saved on a file with extension ".pftr", you can view/edit their contents by changing its extension to ".csv" and opening it with a program like Microsoft Excel.
