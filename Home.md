@@ -8,12 +8,13 @@ In order to use this program you need to be able to start the NTR CFW on your 3D
 ## General Usage
 This guide will assume you can run a CFW like Luma3DS and also, you can use NTR.
 
-1. In your Nintendo 3DS, start NTR mode.
-2. Enable debugger.
-3. Star your game, both retail and digital version are supported.
+1. Read the wiki
+2. In your Nintendo 3DS, start NTR mode.
+3. Enable debugger.
+4. Star your game, both retail and digital version are supported.
 5. Go to Festival Plaza / PSS screen.
 6. Connect to Internet.
 7. In your computer, start PKMN-NTR.exe
-8. Input the IP Address of your New Nintendo 3DS.
+8. Input the IP Address of your Nintendo 3DS.
 9. Click on the _Connect_ button
 10. Enjoy the application!
