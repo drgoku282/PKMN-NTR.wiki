@@ -39,9 +39,15 @@ The game handles the party data in a weird manner whenever the party members are
 
 ***
 
-**_Why is the bot not working?_**
+**_Why the party cannot be edited?_**
 
-Make sure you started the InputRedirection application in your 3DS and you followed all the steps described on the bot's wiki page.
+The game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by modifying a value in the source code and recompiling it.
+
+***
+
+**_Can you add support for dumping data for the entire opponent team?_**
+
+No. It can lead to cheating in online mode. It will never been implemented.
 
 ***
 
