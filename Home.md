@@ -1,5 +1,5 @@
 # PKMN-NTR
-Welcome to the PKMN-NTR wiki! This is a real-time save-editing and bot application for Generation VI Pokémon games (X, Y, OR and AS).
+Welcome to the PKMN-NTR wiki! This is a real-time save-editing and bot application for Pokémon games (X, Y, OR, AS, Sun and Moon).
 
 **Please read the wiki carefully before using the application!** Also disable any NTR cheat plugins before using this application, specially when you're going to use the Bots.
 
