@@ -5,3 +5,4 @@
     * [Breeding](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot)
     * [Wonder Trade](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-trade-bot)
     * [Soft-reset](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot)
+  * [FAQs](https://github.com/drgoku282/PKMN-NTR/wiki/FAQs)
