@@ -39,15 +39,15 @@ The game handles the party data in a weird manner whenever the party members are
 
 ***
 
-**_Why the party cannot be edited?_**
-
-The game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by modifying a value in the source code and recompiling it.
-
-***
-
 **_Can you add support for dumping data for the entire opponent team?_**
 
 No. It can lead to cheating in online mode. It will never been implemented.
+
+***
+
+**_In Generation 7 games, why does the TID field not match with the ID shown in the Trainer Passport?_**
+
+In fact, the TID/SID mechanics from older generations are still the same in the new games (including the ESV/TSV system). The value that is shown in the Trainer Passport is generated from these two values. Their usage in this application is the same as PKHeX, using two fields to change it, the value that will be shown in-game is displayed in a tooltip if you hover over the trainer's or the pokémon's TID/SID fields.
 
 ***
 
