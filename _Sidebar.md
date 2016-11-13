@@ -1,4 +1,5 @@
 * [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR/wiki)
+  * [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7)
   * [Filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters)
   * [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Bots)
     * [Breeding](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot)
