@@ -81,6 +81,12 @@ Feel free to ask in GBATemp or by opening an issue in this site. However certain
 
 ***
 
+**When will the Breeding and Soft-reset bots work in Sun / Moon?_**
+
+Short answer: Probably never. Long answer: Unfortunately, the NTR Debugger, in which is application is based of, only works in the Festival Plaza in online mode, making it useless for breeding and soft-resetting. Everything I've tried to make it work has failed. Not even the memory patch that allows the NTR Viewer work with Pokémon Sun / Moon works when I try to connect with the debugger or with this application. Until a workaround is found, the Breeding ans Soft-reset bots will not be available for Generation 7 games.
+
+***
+
 **_I found a bug in the program, how can I report it?_**
 
 You can post a message in GBATemp or by open an issue in this site.
