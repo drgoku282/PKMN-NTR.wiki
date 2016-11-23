@@ -21,5 +21,5 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 ## Known issues
 The bot will break in the following situations:
-
 - Communication errors.
+- The received pokémon has the same PID as the one you're sending.
