@@ -5,7 +5,8 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 1. Start PKMN-NTR with InputRedirection as normal.
 2. Determine the Pokémon that will be Wonder Traded, you'll need their box, slot and the amount of Pokémon that will be sent.
-3. Go to Festival Plaza and connect to Internet. If you want to collect Festival Coins after the trade, stand next to your trading partner inside the castle. See the pictures below for reference.
+3. Go to Festival Plaza and connect to Internet.
+4. If you want to collect Festival Coins after the trade, activate the checkbox and stand next to your trading partner inside the castle. See the pictures below for reference.
 4. Click on the Run button.
 5. Wait until the Finished message appears.
 
