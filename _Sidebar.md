@@ -3,6 +3,7 @@
   * [Filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters)
   * [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Bots)
     * [Breeding](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot)
-    * [Wonder Trade](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-trade-bot)
+    * [Wonder Trade (Gen 6)](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-6))
+    * [Wonder Trade (Gen 7)](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-7))
     * [Soft-reset](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot)
   * [FAQs](https://github.com/drgoku282/PKMN-NTR/wiki/FAQs)
