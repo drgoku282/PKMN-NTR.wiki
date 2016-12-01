@@ -23,7 +23,8 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 ## Known issues
 
-If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated.
+- If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated.
+- Also sometimes the bot fails to talk with the NPC or he/she doesn't give any FC.
 
 The bot will break in the following situations:
 - Communication errors.
