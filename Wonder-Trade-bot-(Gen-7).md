@@ -27,4 +27,5 @@ If you decide to collect Festival Coins after the trade, the bot will stop every
 
 The bot will break in the following situations:
 - Communication errors.
+- You receive a pokémon that evolves via trading, the bot can't handle when the evolved pokémon learns a new move.
 - The received pokémon has the same PID as the one you're sending.
