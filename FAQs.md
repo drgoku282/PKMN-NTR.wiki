@@ -45,7 +45,7 @@ No. It can lead to cheating in online mode. It will never been implemented.
 
 ***
 
-**_Why does Day Care / Nursery data appear even if there are no pokémon in them?**
+**_Why does Day Care / Nursery data appear even if there are no pokémon in them?_**
 
 This is unknown, but when a pokémon is stored in the Day Care / Nursery the game sets a flag in a memory region next to the Day Care data, and clears the flag (but not the data) when you pick them back. However, it actually provides an safety check if you start the Breeding bot with one or no pokémon in the Day Care. Instead of producing the egg with an empty pokémon slot, it uses the data of the previous pokémon to produce a vaild egg.
 
