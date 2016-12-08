@@ -45,6 +45,12 @@ No. It can lead to cheating in online mode. It will never been implemented.
 
 ***
 
+**_Why does Day Care / Nursery data appear even if there are no pokémon in them?**
+
+This is unknown, but when a pokémon is stored in the Day Care / Nursery the game sets a flag in a memory region next to the Day Care data, and clears the flag (but not the data) when you pick them back. However, it actually provides an safety check if you start the Breeding bot with one or no pokémon in the Day Care. Instead of producing the egg with an empty pokémon slot, it uses the data of the previous pokémon to produce a vaild egg.
+
+***
+
 **_In Generation 7 games, why does the TID field not match with the ID shown in the Trainer Passport?_**
 
 In fact, the TID/SID mechanics from older generations are still the same in the new games (including the ESV/TSV system). The value that is shown in the Trainer Passport is generated from these two values. Their usage in this application is the same as PKHeX, using two fields to change it, the value that will be shown in-game is displayed in a tooltip if you hover over the trainer's or the pokémon's TID/SID fields.
@@ -69,7 +75,7 @@ Close the application, press the _Disconnect_ button and/or press the Home Butto
 
 ***
 
-**_While using the Breeding bot, after a soft-reset the 3DS gets stuck on a black screen, can it be fixed?_**
+**_While using the Soft-reset bot, after a soft-reset the 3DS gets stuck on a black screen, can it be fixed?_**
 
 No, it seems to be an error on NTR. The black screen can occur at any time, sometimes after a couple of soft-restes, some times it might be after thousands of them. Sadly it is something that might not be possible to be fixed.
 
