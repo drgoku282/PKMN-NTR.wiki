@@ -19,14 +19,12 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 - Empty spaces will be skipped by the application but still counted towards the total.
 
 ## Untested features
-- Handling of time-out.
+- None, so far.
 
 ## Known issues
 
-- If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated.
-- Also sometimes the bot fails to talk with the NPC or he/she doesn't give any FC.
+- If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated. The bot will not stop at all and try to keep trading until it crashes in levels where Sophocles doesn't give you a new facility.
 
 The bot will break in the following situations:
 - Communication errors.
-- You receive a pokémon that evolves via trading, the bot can't handle when the evolved pokémon learns a new move.
-- The received pokémon has the same PID as the one you're sending.
+- The received pokémon has the same PID as the one you're sending (Extremely unlikely).
