@@ -19,12 +19,11 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 - Empty spaces will be skipped by the application but still counted towards the total.
 
 ## Untested features
-- None, so far.
+- Handling of connection errors. The ones that are shown in a gray box in the bottom screen such as _Communication with the other player has failed._  could be handled automatically. Other errors such as _Communication failed. Turn off your 3DS_ will cause the bot to stop.
 
 ## Known issues
 
-- If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated. The bot will not stop at all and try to keep trading until it crashes in levels where Sophocles doesn't give you a new facility.
+- If you decide to collect Festival Coins after the trade, the bot will stop every time your Festival Plaza gains a level, due a different event happening every time your Plaza levels up, the handling cannot be automated. The bot will not stop at all and try to keep trading until it crashes in levels where Sophocles doesn't give you a new facility (4, 8, 10, 20, 30, 50, 60, 70, 100).
 
 The bot will break in the following situations:
-- Communication errors.
 - The received pokémon has the same PID as the one you're sending (Extremely unlikely).
