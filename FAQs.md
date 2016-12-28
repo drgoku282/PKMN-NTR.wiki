@@ -6,7 +6,11 @@ Here is a list of common questions that users have and their answers. Please rea
 
 **_What is this application?_**
 
-PKMN-NTR is real-time memory editing program for pokémon games in the Nintendo 3DS. In other words, is a mini-PKHeX that runs in-game. It also has a couple of bots capable of Wonder Trading pokémon or Breeding.
+PKMN-NTR is real-time memory editing program for Pokémon games on the Nintendo 3DS. In other words, is a mini-PKHeX you can use while the game is running. It also has a couple of bots capable of Wonder Trading Pokémon or Breeding.
+
+**_Why not just use PKHeX?_**
+
+PKMN-NTR allows changes while the game is running, which means you don't need to save, close the game, export the savegame, etc. every time you want to view or edit something. What's more, you can view data that isn't kept in a save file, such as wild Pokémon encounters, your trade partner's Pokémon or single-player opponents' Pokémon.
 
 ***
 
@@ -23,7 +27,7 @@ PKMN-NTR is real-time memory editing program for pokémon games in the Nintendo 
 
 **_Why Generation 7 games work exclusively with a New Nintendo 3DS?_**
 
-Because the games use the Extended Memory mode, which clears certain sections of the 3DS' RAM which are used by NTR. There is no workaround to this problem.
+The games use the Extended Memory mode - on "old" 3DS models starting the game causes a reset that unloads NTR CFW from memory. There is no workaround to this problem.
 
 ***
 
@@ -39,21 +43,21 @@ The game handles the party data in a weird manner whenever the party members are
 
 ***
 
-**_Can you add support for dumping data for the entire opponent team?_**
+**_Can you add support for dumping data for the opponent team in multiplayer?_**
 
-No. It can lead to cheating in online mode. It will never been implemented.
+No. We know how you will use it. It will never be implemented.
 
 ***
 
-**_Why does Day Care / Nursery data appear even if there are no pokémon in them?_**
+**_Why does Day Care / Nursery data appear even if there are no Pokémon in them?_**
 
-This is unknown, but when a pokémon is stored in the Day Care / Nursery the game sets a flag in a memory region next to the Day Care data, and clears the flag (but not the data) when you pick them back. However, it actually provides an safety check if you start the Breeding bot with one or no pokémon in the Day Care. Instead of producing the egg with an empty pokémon slot, it uses the data of the previous pokémon to produce a vaild egg.
+When you pick up a Pokémon from the Day Care, the game marks the slot as unused, but doesn't clear the previous Pokémon's data. However, it actually provides an safety check if you start the Breeding bot with one or no Pokémon in the Day Care. Instead of producing the egg with an empty Pokémon slot, it uses the data of the previous Pokémon to produce a valid egg.
 
 ***
 
 **_In Generation 7 games, why does the TID field not match with the ID shown in the Trainer Passport?_**
 
-In fact, the TID/SID mechanics from older generations are still the same in the new games (including the ESV/TSV system). The value that is shown in the Trainer Passport is generated from these two values. Their usage in this application is the same as PKHeX, using two fields to change it, the value that will be shown in-game is displayed in a tooltip if you hover over the trainer's or the pokémon's TID/SID fields.
+The ID value shown in your Trainer Passport is generated from your TID and SID. In fact, the TID/SID mechanics from older generations are still the same in the new games (including the ESV/TSV system), they are just displayed differently in-game. Their usage in this application is the same as PKHeX, using two fields to change it, the value that will be shown in-game is displayed in a tooltip if you hover over the trainer's or the Pokémon's TID/SID fields.
 
 ***
 
@@ -69,7 +73,7 @@ Do not worry, just send any command from the _Controls_ tab to fix them.
 
 ***
 
-**_How can I make the bot stop asap? Sometimes the Stop Bot button takes several seconds to stop_**
+**_How can I make the bot stop ASAP? Sometimes the Stop Bot button takes several seconds to stop_**
 
 Close the application, press the _Disconnect_ button and/or press the Home Button on your 3DS. The program might crash afterwards but it's harmless.
 
