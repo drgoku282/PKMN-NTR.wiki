@@ -18,19 +18,21 @@ This script will trigger a encounter with a pokémon and soft-reset the game whe
 
 ![Tapus](http://i.imgur.com/Gmm8SE1.png)
 
-- **Wild pokémon:** Supports any wild pokémon, when you select this mode it will show another box to choose an species. This bot will use honey to attract a pokémon, check its stats an compare them with the loaded filter, it will flee if there is no match or if the species is incorrect. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
-- **Ultra Beasts/Necrozma:** A variation of the above bot, the timing is adjusted for the power-up animation and the dialog that appears after running from battle. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
+- **Wild Pokémon:** Supports any wild pokémon, when you select this mode it will show another box to choose an species. This bot will use honey to attract a pokémon, check its stats an compare them with the loaded filter, it will flee if there is no match or if the species is incorrect. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
+- **Ultra Beasts / Necrozma:** A variation of the above bot, the timing is adjusted for the power-up animation and the dialog that appears after running from battle. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
 
 ![Honey](http://i.imgur.com/m0iAwO6.png)
 
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
+- Excepting for Event and Type:Null 
 - Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, it's recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
-- None, so far.
+- Necrozma encounter.
 
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
 - The reconnection after a soft-reset is time-based, please report if the bot tries to reconnect before the Title Screen cutscene starts.
 - Some event pokémon (like Munchlax or Magearna) can be nicknamed after receiving then, however as the data only appears after entering the nickname, the entire process should be skipped, however, sometimes it can enter to the nickname screen but the bot will try to get out from it. If you want to nickname your event pokémon or it nicknames it with some name, talk to the Name Rater in Heahea City or deposit them in a box and nickname them using the application.
+- Don't use the Wild Pokémon mode if there is a Ultra Beast or Necrozma roaming, capture them first and then use this bot.
