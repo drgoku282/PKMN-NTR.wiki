@@ -25,7 +25,7 @@ This script will trigger a encounter with a pokémon and soft-reset the game whe
 
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
-- Also for Taupus, Wild pokémon and Ultra Beast/Necrozma modes, it's recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
+- Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, it's recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
 - None, so far.
