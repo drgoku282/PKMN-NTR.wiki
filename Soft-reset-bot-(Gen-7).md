@@ -10,14 +10,22 @@ This script will trigger a encounter with a pokémon and soft-reset the game whe
 
 ## Types of soft-reset
 - **Event:** Any pokémon that the Mystery Gift Man gives to you. Also supports QR Magearna in Hau'oli City. _Before starting:_ Make sure you have only one pokémon in your party and your character is front of the Man at the Pokémon Center (see image below for reference), also you must only have one pokémon in your party.
+
+![Event pokémon](http://i.imgur.com/LrUQGLW.png)
+
 - **Type:Null:** Supports same pokémon as the Event type, the difference is that it tries more button presses because Gladion's dialog is longer than other event pokémon. _Before starting:_ Make sure you have only one pokémon in your party and your character is front of Gladion at Aether Paradise.
 - **Tapus:** For Tapu Koko (after Elite Four rematch), Tapu Lele, Tapu Bulu and Tapu Fini. _Before starting:_ Make sure you are in front of the statue, see image below for reference.
 
-![Event pokémon](http://i.imgur.com/LrUQGLW.png)
 ![Tapus](http://i.imgur.com/Gmm8SE1.png)
+
+- **Wild pokémon:** Supports any wild pokémon, when you select this mode it will show another box to choose an species. This bot will use honey to attract a pokémon, check its stats an compare them with the loaded filter, it will flee if there is no match or if the species is incorrect. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
+- **Ultra Beasts/Necrozma:** A variation of the above bot, the timing is adjusted for the power-up animation and the dialog that appears after running from battle. _Before starting:_ Make sure you put Honey at the top of the item list (see image below for reference) and is the last selected item. You can do this by selecting the Honey item in the menu and then pressing only the B button to close all menus. To check if it is done correctly, open the menu and mash the A button, if the Honey is used, the setup is correct. If you don't put honey in the first slot of the Item list, anything that is on that slot will be replaced by 999 Honey.
+
+![Honey](http://i.imgur.com/m0iAwO6.png)
 
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
+- Also for Taupus, Wild pokémon and Ultra Beast/Necrozma modes, it's recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
 - None, so far.
