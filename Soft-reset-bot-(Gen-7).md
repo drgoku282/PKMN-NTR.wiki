@@ -1,4 +1,4 @@
-This script will trigger a encounter with a pokémon and soft-reset the game when it does not comply with a set or user selected characteristics such as Nature or IV's.
+This script will trigger a encounter with a pokémon and soft-reset the game (or flee from battle in certain modes) when it does not comply with a set or user selected characteristics such as Nature or IV's.
 
 # Usage
 1. Start PKMN-NTR with InputRedirection as normal.
