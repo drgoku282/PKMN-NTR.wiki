@@ -26,7 +26,7 @@ This script will trigger a encounter with a pokémon and soft-reset the game (or
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
 - Excepting for Event and Type:Null modes, you can use a pokémon with Synchronize at the front of your party if you want to make nature searching faster. That pokémon can be fainted.
-- Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, it's recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
+- Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, make sure that the pokémon that is sent to battle is capable of fleeing from battle 100% of the time, the bot will break otherwise, give it a Smoke Ball if needed. It's also recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
 - Necrozma encounter.
@@ -34,5 +34,4 @@ This script will trigger a encounter with a pokémon and soft-reset the game (or
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
 - The reconnection after a soft-reset is time-based, please report if the bot tries to reconnect before the Title Screen cutscene starts.
-- Some event pokémon (like Munchlax or Magearna) can be nicknamed after receiving then, however as the data only appears after entering the nickname, the entire process should be skipped, however, sometimes it can enter to the nickname screen but the bot will try to get out from it. If you want to nickname your event pokémon or it nicknames it with some name, talk to the Name Rater in Heahea City or deposit them in a box and nickname them using the application.
-- Don't use the Wild Pokémon mode if there is a Ultra Beast or Necrozma roaming, capture them first and then use this bot.
+- Some event pokémon (like Munchlax or Magearna) can be nicknamed after receiving then, however as the data only appears after entering the nickname, the entire process should be skipped, however, sometimes it can enter to the nickname screen but the bot will try to get out from it. If you want to nickname your event pokémon or it nicknames it with some name, talk to the Name Rater in Heahea City or deposit them in a box and nickname them using the application..
