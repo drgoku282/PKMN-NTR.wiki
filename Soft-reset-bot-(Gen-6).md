@@ -36,4 +36,3 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
 - The loading of the game it's still time-based, because the reconnection is moved after the game is loaded.
-- A report says that the bot doesn't work in a japanese region changed emuNAND using a CIA-installed game. Needs confirmation
