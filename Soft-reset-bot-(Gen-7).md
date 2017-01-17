@@ -25,7 +25,7 @@ This script will trigger a encounter with a pokémon and soft-reset the game (or
 
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
-- Excepting for Event and Type:Null modes, you can use a pokémon with Synchronize at the front of your party if you want to make nature searching faster. That pokémon can be fainted.
+- Excepting for Event mode, you can use a pokémon with Synchronize at the front of your party if you want to make nature searching faster. That pokémon can be fainted.
 - Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, make sure that the pokémon that is sent to battle is capable of fleeing from battle 100% of the time, the bot will break otherwise, give it a Smoke Ball if needed. It's also recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
