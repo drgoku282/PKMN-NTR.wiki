@@ -6,28 +6,47 @@ Here is a list of common questions that users have and their answers. Please rea
 
 **_What is this application?_**
 
-PKMN-NTR is real-time memory editing program for Pokémon games on the Nintendo 3DS. In other words, is a mini-PKHeX you can use while the game is running. It also has a couple of bots capable of Wonder Trading Pokémon or Breeding.
+PKMN-NTR is a On-the-air (OTA) memory editing program for Pokémon games on the Nintendo 3DS. In other words, is a mini-PKHeX you can use while the game is running. It also has a some bots capable of automatically doing tasks such as Wonder Trade, Soft-resetting or Breeding.
+
+***
 
 **_Why not just use PKHeX?_**
 
-PKMN-NTR allows changes while the game is running, which means you don't need to save, close the game, export the savegame, etc. every time you want to view or edit something. What's more, you can view data that isn't kept in a save file, such as wild Pokémon encounters, your trade partner's Pokémon or single-player opponents' Pokémon.
+PKMN-NTR allows changes while the game is running, which means you don't need to save, close the game, export the savegame, etc. every time you want to view or edit something. What's more, you can view data that isn't kept in a save file, such as wild Pokémon encounters, your trade partner's Pokémon or single-player opponent's Pokémon.
 
 ***
 
 **_Which games are compatible?_**
 
-- Pokémon X
-- Pokémon Y
-- Pokémon Omega Ruby
-- Pokémon Alpha Sapphire
-- Pokémon Sun (New Nintendo 3DS only)
-- Pokémon Moon (New Nintendo 3DS only)
+- Pokémon X (Ver. 1.5)
+- Pokémon Y (Ver. 1.5)
+- Pokémon Omega Ruby (Ver. 1.4)
+- Pokémon Alpha Sapphire (Ver. 1.4)
+- Pokémon Sun (Ver. 1.1, New Nintendo 3DS only)
+- Pokémon Moon (Ver. 1.1, New Nintendo 3DS only)
+
+Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported.
+
+***
+
+**_Can I use this application with a Mac or Linux computer?_**
+
+PKMN-NTR was designed in a Windows environment and I have only tested this application on a computer running Windows 10. However there are reports that it will run fine in a Mac/Linux computer using Mono, you can ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/) for help.
 
 ***
 
 **_Why Generation 7 games work exclusively with a New Nintendo 3DS?_**
 
 The games use the Extended Memory mode - on "old" 3DS models starting the game causes a reset that unloads NTR CFW from memory. There is no workaround to this problem.
+
+***
+
+**_Can I inject pokémon from previous generations to the game?_**
+
+No, the program lacks the code to transfer pokémon from one generation to another. However you can use PKHeX to do the conversion and then inject them into the game using PKMN-NTR.
+
+Working with generation 6 games makes the program only accept .pk6 and .ek6 files. With generation 7 games you can only use 
+.pk7 and .ek7 files.
 
 ***
 
@@ -61,6 +80,24 @@ The ID value shown in your Trainer Passport is generated from your TID and SID. 
 
 ***
 
+**_How do I use a bot? Which bots are available?_**
+
+See [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Bots) of the wiki for general instructions. If you're looking or specific instructions for each bot see:
+
+- Breeding bot
+  - [Generation 6](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-6))
+  - [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-7))
+- Wonder Trade bot
+  - [Generation 6](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-6))
+  - [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-7))
+- Soft-reset bot
+  - [Generation 6](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-6))
+  - [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-7))
+
+If you need instructions for building a filter to use with the Breeding and Soft-reset bots see [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
+
+***
+
 **_Why the bot stopped working suddenly?_**
 
 Although there are lots of check to make the bot running as consistently as possible, the bot it's not perfect and can hang at any time, mostly due Wi-Fi communication lag. Your best bet is stop the bot and/or restarting the application and try again. If the error repeats frequently in the same situation, you should report it on GBATemp or by opening an issue in this site. Remember to keep the log if you're asked for it.
@@ -73,7 +110,7 @@ Do not worry, just send any command from the _Controls_ tab to fix them.
 
 ***
 
-**_How can I make the bot stop ASAP? Sometimes the Stop Bot button takes several seconds to stop_**
+**_How can I make the bot stop ASAP? Sometimes the Stop Bot button takes several seconds to stop._**
 
 Close the application, press the _Disconnect_ button and/or press the Home Button on your 3DS. The program might crash afterwards but it's harmless.
 
@@ -85,12 +122,26 @@ No, it seems to be an error on NTR. The black screen can occur at any time, some
 
 ***
 
-**_Can you implement X feature?_**
+**_I think you can implement an awesome new feature to the program, how can I contact you aobut this?_**
 
-Feel free to ask in GBATemp or by opening an issue in this site. However certain functions will not be implemented because they are impractical for the program.
+Feel free to ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/) or by opening an issue in this site. However certain functions will not be implemented because they are impractical for the program (see next question).
+
+***
+
+**_Which features will not be implemented?_**
+
+- Anything that involves fishing.
+- Pokédex manipulation.
+- Features for social media (YouTube, Twitch, etc.)
+- Pokémon transferring between different generations.
+- Party editing.
+- Dumping opponent team during a battle.
+- Horde bot in Generation 6.
+
+Anything on this list is subject to change.
 
 ***
 
 **_I found a bug in the program, how can I report it?_**
 
-You can post a message in GBATemp or by open an issue in this site.
+You can post a message in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/) or you can also open an issue in this site.
