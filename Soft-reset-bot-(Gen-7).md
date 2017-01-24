@@ -25,11 +25,13 @@ This script will trigger a encounter with a pokémon and soft-reset the game (or
 
 # Notes
 - It's recommended to register the pokémon in your pokédex before picking up an Event to speed up the process. The data of the pokémon doesn't appear until the message "X was added to your party" appears, and is only shown after Rotom shows you the dex entry.
-- Excepting for Event mode, you can use a pokémon with Synchronize at the front of your party if you want to make nature searching faster. That pokémon can be fainted.
-- Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, make sure that the pokémon that is sent to battle is capable of fleeing from battle 100% of the time, the bot will break otherwise, give it a Smoke Ball if needed. It's also recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
+- Excepting for Event pokémon, you can use a pokémon with Synchronize at the front of your party if you want to make nature searching faster. That pokémon can be fainted.
+- Also for Solgaleo/Lunala, Wild pokémon and Ultra Beast/Necrozma modes, make sure that the pokémon that is sent to battle is capable of fleeing from battle 100% of the time, the bot will break otherwise, give it a Smoke Ball if needed. You can also give it a move that allows it to escape form battle such as _Teleport_.
+- On the same modes as above, it's also recommended to unregister any Poké-Ride that is assigned to the Down button, specially Charizard.
 
 ## Untested features
 - Necrozma encounter.
+- Cosmog soft-reset, Event mode might work.
 
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
