@@ -5,21 +5,35 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 1. Start PKMN-NTR with InputRedirection as normal.
 2. Determine the Pokémon that will be Wonder Traded, you'll need their box, slot and the amount of Pokémon that will be sent.
-3. Go to Festival Plaza and connect to Internet.
-4. If you want to collect Festival Coins after the trade, activate the checkbox and stand next to your trading partner inside the castle. See the pictures below for reference.
-4. Click on the Run button.
-5. Wait until the Finished message appears.
+3. Enter the desired options for the bot on the other fields.
+4. Go to Festival Plaza and connect to Internet.
+5. Click on the Run button.
+6. Wait until the Finished message appears.
 
 ![Top Screen](http://i.imgur.com/w0wYF08.png)
 ![Bottom Screen](http://i.imgur.com/kk2pjf3.png)
+
+## Options
+- **Pokémon source**:
+  - _PC Boxes_: The bot will trade pokémon from the boxes on your game.
+  - _Wonder Trade Folder_: When you run the bot a folder called "Wonder Trade" is created, if you put some .pk7 files inside, it the program will read them and write them to the game to Trade. This will loop through all valid files it finds.
+  - _WT Folder (Random)_: Same as above, but every time, it will select a .pk7 file in the "Wonder Trade folder" at random.
+- **After trading**: None of the following features are enabled when the bot is running on endless mode.
+  - _Dump Boxes_: This will dump all the boxes in the game in a file inside the "Wonder Trade" folder with a similar name as the backup. This option doesn't affect or is affected by the other three.
+  - _Do nothing_: The name explains everything.
+  - _Restore backup_: This will restore all the boxes using the backup done when the bot was started.
+  - _Delete traded pokémon_: All obtained pokémon will be deleted from the PC.
+- **Collect FC after a trade**: If checked, it will talk with your trade partner after the Wonder Trade to obtain FC, see the imagen above for reference. The bot will stop every time it detects a Festival Plaza level-up.
+- **Run endlessly**: When the trades count reaches zero, it will reset all fields to the values they had when the bot was started, the only way to stop in this mode is using the "Stop Bot" button or a bot crash. The _After trading_ options are unavailable in this mode.
 
 # Notes
 
 - This bot will assume that you've unlocked all 32 boxes on your game.
 - Empty spaces will be skipped by the application but still counted towards the total.
+- A backup of your boxes is created every time this bot is stared. It will be stored inside the "Wonder Trade" folder. The filename contains a time stamp with the following format: "WTBefore-YYYYMMDDHHMMSS.ek7".
 
 ## Untested features
-- Handling of connection errors. The ones that are shown in a gray box in the bottom screen such as _Communication with the other player has failed._  could be handled automatically. Other errors such as _Communication failed. Turn off your 3DS_ will cause the bot to stop.
+- None, so far
 
 ## Known issues
 
@@ -27,3 +41,5 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 The bot will break in the following situations:
 - The received pokémon has the same PID as the one you're sending (Extremely unlikely).
+- Communication errors, of any kind.
+- People wanting to trade with you, you can disable communication with guests to avoid receiving requests, but you also won't be able to get any FC.
