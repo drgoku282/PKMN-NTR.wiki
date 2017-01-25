@@ -15,10 +15,11 @@ This script will start producing eggs from the day care and depositing them in t
 1. **Simple:** This mode will start producing the selected amount of eggs and ignore any other filters.
 2. **Filter:** This mode produces eggs until one matches all the selected [filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
 3. **ESV/TSV:** This mode produces eggs until it finds an egg whose ESV matches with a list of TSV previously defined.
+4. **Accept/Reject:** This mode is intended to be used with the eggRNG method, you can input the number of eggs to accept in the box field and the number of eggs to reject in the slot field, then, the bot will stop. The accepted eggs will be put on the last active box.
 
 # Notes
 - After a bot stop, if your 3DS buttons and/or touch screen doesn't work, just send any command from the Controls tab to fix them.
-- Modes are independent of each other. ESV/TSV mode will ignore filters. Filter mode will ignore TSV/ESV list.
+- Modes are independent of each other. ESV/TSV mode will ignore filters. Filter mode will ignore TSV/ESV list. Accept/Reject mode will ignore all other options.
 - In all modes you can select a maximum number of eggs to produce.
 - Make sure you have enough space to deposit these eggs. The program will skip non-empty spaces and deposit the egg in the next available empty space.
 - The bot will assume you have unlocked all 32 boxes in the PC.
