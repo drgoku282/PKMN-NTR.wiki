@@ -43,3 +43,4 @@ The bot will break in the following situations:
 - The received pokémon has the same PID as the one you're sending (Extremely unlikely).
 - Communication errors, of any kind.
 - People wanting to trade with you, you can disable communication with guests to avoid receiving requests, but you also won't be able to get any FC.
+- The pokémon cannot be traded due special ribbons or being illegal. It's up to the user to make sure their pokémon can be traded.
