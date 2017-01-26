@@ -130,10 +130,10 @@ Feel free to ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-mem
 
 **_Which features will not be implemented?_**
 
+- Support for Gen I Virtual Console games.
 - Anything that involves fishing.
 - Pokédex manipulation.
-- Features for social media (YouTube, Twitch, etc.)
-- Pokémon transferring between different generations.
+- Pokémon transferring between different generations, use PKHeX for that and then inject.
 - Party editing.
 - Dumping opponent team during a battle.
 - Horde bot in Generation 6.
