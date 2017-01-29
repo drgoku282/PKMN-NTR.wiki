@@ -20,8 +20,8 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
 - **Event:** Any pokémon that the Mystery Gift Lady gives to you. _Before starting:_ Make sure you're in front of the Lady at the Pokémon Center, also you must only have one pokémon in your party. The bot will reset the game (soft-reset #0) immediately after disabling PSS for initializing the the party data in the RAM, so the received event is always in the same position.
 - **Groudon/Kyogre**: Only rematch is supported. _Before starting:_ The PokéNav doesn't work in the area where they are located, so you need to manually disable the PSS communications, walk in fron of the legendary pokémon and save the game.
 - **Walk:** Regigigas, Lugia, Ho-Oh. _Before starting:_ You need to walk foward one step to start the battle, make sure you're on the right position.
-- **Dialga/Palkia/Giratina:**: Soaring in the sky bot, movement can fail at any time. _Before starting:_ Make sure you are anywhere in Route 120 and the Eon Flute is the only registered item. The bot will only press the Y button to activate it.
-- **Tornadus/Thundurus/Landorus:**: Soaring in the sky bot, movement can fail at any time. _Before starting:_ Make sure you are anywhere in Dewford Town and the Eon Flute is the only registered item. The bot will only press the Y button to activate it.
+- **Dialga/Palkia/Giratina:**: Soaring in the sky bot, movement can fail at any time. _Before starting:_ Make sure you are anywhere in Dewford Town and the Eon Flute is the only registered item. The bot will only press the Y button to activate it.
+- **Tornadus/Thundurus/Landorus:**: Soaring in the sky bot, movement can fail at any time. _Before starting:_ Make sure you are anywhere in Route 120 and the Eon Flute is the only registered item. The bot will only press the Y button to activate it.
 
 # Notes
 - Remember to use a Pokémon with the Synchronize ability and the desired nature to speed up the process for non-event pokémon.
