@@ -31,9 +31,11 @@ This script will trigger a battle against a Legendary Pokémon or talk to the My
   - Regular: Xerneas, Yveltal, Zygarde, Articuno, Zapdos, Moltres, Rayquaza, Latios (Eon Ticket), Latias (Eon Ticket).
   - Mirage Spot: Kyurem, Cresselia.
   - Step: Regigigas, Ho-Oh.
+  - Soaring bots: Giratina, Landorus.
 - Unsupported pokémon:
   - All these pokémon in main story: Latios, Latias, Groudon, Kyogre, Deoxys.
 
 ## Known issues
 - **This bot may break at random in a black screen after a soft-reset**, this problem seems to be from NTR itself and can't be fixed.
 - The loading of the game it's still time-based, because the reconnection is moved after the game is loaded.
+- In the soaring in the sky bots, if you have an encounter with the flying bird pokémon, the bot will break.
