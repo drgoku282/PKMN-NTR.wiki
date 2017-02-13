@@ -21,4 +21,4 @@ PKMN-NTR also uses the following dependencies, if you have the NuGet package man
 * Costura.Fody
 * Octokit
 
-**Note:** Compilation has only been performed on Visual Studio IDE. Don't use the Mono- build settings.
+**Note:** Compilation has only been performed on Visual Studio IDE. Don't use the Mono- build settings. Also development is being held using the last stable version of PKHeX, if you user newer commits there might be some bugs.
