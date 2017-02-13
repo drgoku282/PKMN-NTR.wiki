@@ -8,4 +8,5 @@
     * [Wonder Trade (Gen 7)](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-7))
     * [Soft-reset (Gen 6)](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-6))
     * [Soft-reset (Gen 7)](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-7))
+  * [Compilation](https://github.com/drgoku282/PKMN-NTR/wiki/Compilation)
   * [FAQs](https://github.com/drgoku282/PKMN-NTR/wiki/FAQs)
