@@ -7,13 +7,15 @@ In Visual Studio, if you have the [GitHub Extension](https://visualstudio.github
 * https://github.com/kwsch/PKHeX.git
 * https://github.com/drgoku282/PKMN-NTR.git
 
-Or you can go to [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR) and [PKHeX](https://github.com/kwsch/PKHeX) GitHub pages, click on _Clone or download_ and select _Open in Visual Studio_.
+Or you can go to [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR) and [PKHeX](https://github.com/kwsch/PKHeX) GitHub pages, click on _Clone or download_ and select _Open in Visual Studio_, it will open the application to clone the repository. After cloning both, you can open the PKMN-NTR solution and compile it.
 
-At the end, in order to make PKMN-NTR recognize PKHeX source the folder structure should be the following one.
+At the end, in order to make PKMN-NTR recognize PKHeX source the folder structure should be the next one:
 
 * Common parent folder
   * PKMN-NTR
+    * License and Readme files, and other PKMN-NTR folder
   * PKHeX
+    * License and Readme files. also other PKHeX folders
 
 PKMN-NTR also uses the following dependencies, if you have the NuGet package manager already installed, it will download them automatically:
 
