@@ -20,3 +20,5 @@ PKMN-NTR also uses the following dependencies, if you have the NuGet package man
 * Fody
 * Costura.Fody
 * Octokit
+
+**Note:** Compilation has only been performed on Visual Studio IDE. Don't use the Mono- build settings.
