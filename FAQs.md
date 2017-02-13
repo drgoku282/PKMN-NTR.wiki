@@ -2,6 +2,8 @@
 
 Here is a list of common questions that users have and their answers. Please read this page before asking questions.
 
+_**These questions may only apply to 3.0 version or higher, but it's currently on development, ask on the GBATemp thread for support for 2.* versions.**_
+
 ***
 
 **_What is this application?_**
@@ -16,16 +18,22 @@ PKMN-NTR allows changes while the game is running, which means you don't need to
 
 ***
 
+**_Does this program have any requirements.?_**
+
+Yes, .NET Framework 4.6 is needed, Windows 10 users have it already installed with the OS, Windows Vista, 7 and 8 users can download it from [here](https://www.microsoft.com/en-us/download/details.aspx?id=48130).
+
+***
+
 **_Which games are compatible?_**
 
 - Pokémon X (Ver. 1.5)
 - Pokémon Y (Ver. 1.5)
 - Pokémon Omega Ruby (Ver. 1.4)
 - Pokémon Alpha Sapphire (Ver. 1.4)
-- Pokémon Sun (Ver. 1.1, New Nintendo 3DS only)
-- Pokémon Moon (Ver. 1.1, New Nintendo 3DS only)
+- Pokémon Sun (Ver. 1.1
+- Pokémon Moon (Ver. 1.1)
 
-Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported.
+Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported. There might be issues when using Pokémon Sun and Moon in Old 3DS with NTR-Mode3.
 
 ***
 
@@ -35,18 +43,17 @@ PKMN-NTR was designed in a Windows environment and I have only tested this appli
 
 ***
 
-**_Why Generation 7 games work exclusively with a New Nintendo 3DS?_**
+**_How can I inject a pokémon file in my computer to the game?_**
 
-The games use the Extended Memory mode - on "old" 3DS models starting the game causes a reset that unloads NTR CFW from memory. There is no workaround to this problem.
+Just drag and drop the file onto the tabs, and use the Write or the Clone function.
 
 ***
 
-**_Can I inject pokémon from previous generations to the game?_**
+**_Which files are supported?_**
 
-No, the program lacks the code to transfer pokémon from one generation to another. However you can use PKHeX to do the conversion and then inject them into the game using PKMN-NTR.
-
-Working with generation 6 games makes the program only accept .pk6 and .ek6 files. With generation 7 games you can only use 
-.pk7 and .ek7 files.
+* Decrypted single pokémon files: (.pk*)
+* Encrypted single pokémon files: (.ek*)
+* Mystery gift files: (.pgt, .pcd, .pgf, .wc*)
 
 ***
 
@@ -70,7 +77,7 @@ No. We know how you will use it. It will never be implemented.
 
 **_Why does Day Care / Nursery data appear even if there are no Pokémon in them?_**
 
-When you pick up a Pokémon from the Day Care, the game marks the slot as unused, but doesn't clear the previous Pokémon's data. However, it actually provides an safety check if you start the Breeding bot with one or no Pokémon in the Day Care. Instead of producing the egg with an empty Pokémon slot, it uses the data of the previous Pokémon to produce a valid egg.
+When you pick up a Pokémon from the Day Care, the game marks the slot as unused, but doesn't clear the previous Pokémon's data. However, it actually provides an safety check if you start the Breeding bot with one or no Pokémon in the Day Care. Instead of producing the egg with an empty Pokémon slot, it uses the data of the previous Pokémon to produce a "valid egg".
 
 ***
 
@@ -106,13 +113,13 @@ Although there are lots of check to make the bot running as consistently as poss
 
 **_After I stopped a bot, the 3DS' buttons and/or touchscreen doesn't respond, but the game seems to be running fine, how can I fix this?_**
 
-Do not worry, just send any command from the _Controls_ tab to fix them.
+Do not worry, just send any command from the _Controls_ tab to unfreeze the controls.
 
 ***
 
 **_How can I make the bot stop ASAP? Sometimes the Stop Bot button takes several seconds to stop._**
 
-Close the application, press the _Disconnect_ button and/or press the Home Button on your 3DS. The program might crash afterwards but it's harmless.
+Close the application (will ask for confirmation), press the _Disconnect_ button and/or press the Home Button on your 3DS. The program might crash afterwards but it's harmless.
 
 ***
 
@@ -130,15 +137,19 @@ Feel free to ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-mem
 
 **_Which features will not be implemented?_**
 
-- Support for Gen I Virtual Console games.
+- Support for Gen I Virtual Console or DS games.
 - Anything that involves fishing.
 - Pokédex manipulation.
-- Pokémon transferring between different generations, use PKHeX for that and then inject.
-- Party editing.
 - Dumping opponent team during a battle.
 - Horde bot in Generation 6.
 
 Anything on this list is subject to change.
+
+***
+
+**_I want to compile the program myself but I get a lot of errors/missing namespaces/solution doesn't open..._**
+
+PKMN-NTR has PKHeX as dependency, you need to have both source files in order to compile the application. See the [Compilation](https://github.com/drgoku282/PKMN-NTR/wiki/Compilation) page for more details.
 
 ***
 
