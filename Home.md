@@ -1,20 +1,22 @@
 # PKMN-NTR
-Welcome to the PKMN-NTR wiki! This is a real-time save-editing and bot application for Pokémon games (X, Y, OR, AS, Sun and Moon).
+Welcome to the PKMN-NTR wiki! This is a on-the-air save-editing and bot application for Pokémon games (X, Y, Omega Ruby, Alpha Sapphire, Sun and Moon).
 
-**Please read the wiki carefully before using the application!** Also disable any NTR cheat plugins before using this application, specially when you're going to use the Bots.
+**Please read the wiki carefully before using the application!** Also delete any NTR cheat plugins before using this application, specially when you're going to use the Bots.
 
-In order to use this program you need to be able to start the NTR CFW on your 3DS, this wiki will not cover that part, there's lot of guides in internet which can help you.
+In order to use this program you need to be able to start the NTR-CFW on your 3DS, this wiki will not cover that part, there's lot of guides in internet which can help you.
 
 ## General Usage
-This guide will assume you can run a CFW like Luma3DS and also, you can use NTR.
+This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-CFW.
 
-1. Read the wiki
-2. In your Nintendo 3DS, start NTR mode.
-3. Enable debugger.
-4. Star your game, both retail and digital version are supported.
-5. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
-6. Connect to Internet.
-7. In your computer, start PKMN-NTR.exe
-8. Input the IP Address of your Nintendo 3DS.
-9. Click on the _Connect_ button
-10. Enjoy the application!
+1. **Read the wiki**
+2. Look for your 3DS' IP address using FBI or an FTP client.
+3. Start NTR-CFW (Use Mode-3 if you want to use a Gen 7 game in an old 3DS).
+4. If you want to use bots, enable InputRedirection.
+4. Open your game, both retail and digital version are supported.
+5. Enable the NTR debugger.
+6. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
+7. Connect to Internet.
+8. In your computer, start PKMN-NTR.exe.
+9. Input the IP Address of your Nintendo 3DS.
+10. Click on the _Connect_ button
+11. Enjoy the application!
