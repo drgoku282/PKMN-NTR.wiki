@@ -3,12 +3,13 @@ This script will start producing eggs from the day care and depositing them in t
 # Usage
 1. Start PKMN-NTR with InputRedirection as normal.
 2. Deposit the parent pokémon in the Day Care.
-3. Make sure you only have one pokémon in your party.
+3. Make sure you have only **one** pokémon in your party.
 4. Stand in front of the Day Care Man. See the pictures below for reference.
-5. Select a mode and input the necessary information.
-6. If you are breeding in ORAS, and changed the position of the Organize Boxes with Lanette, change it on the program (Make sure Top is checked). Also select the appropriate Day Care which will be used. XY players can ignore these settings.
-7. Press the Run button.
-8. Wait until the bot finishes.
+5. In the _Tools_ tab, click on the _Breeding Bot_ button.
+6. Select a mode and input the necessary information.
+7. If you are breeding in ORAS, and changed the position of the Organize Boxes with Lanette, change it on the program (Make sure Top is checked). Also select the appropriate Day Care which will be used.
+8. Press the Run button.
+9. Wait until the bot finishes.
 
 ![XY Daycare](http://i.imgur.com/eXhb3ez.png) ![ORAS Daycare 1](http://i.imgur.com/JcbKlsu.png) ![ORAS Daycare 2](http://i.imgur.com/4txXHyO.png)
 
