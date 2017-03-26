@@ -23,4 +23,14 @@ PKMN-NTR also uses the following dependencies, if you have the NuGet package man
 * Costura.Fody
 * Octokit
 
-**Note:** Compilation has only been performed on Visual Studio IDE. Don't use the Mono- build settings. Also development is being held using the last stable version of PKHeX, if you user newer commits there might be some bugs.
+### Notes
+- Development is being made on Microsoft Visual Studio 2017 (2015 should work too).
+- Don't use the Mono- build settings.
+- The latest stable version of PKHeX.Core is used for building, if you user newer commits there might be some bugs or the program will not compile at all.
+- To revert to a previous commit, open PKHeX source in Visual Studio, go to _Team Explorer_, select _Sync_. Pull all recent commits and then go to _Actions_ -> _View History_. Search for the commit listed below and reset your local repository deleting all changes.
+- **Current stable version of PKMN-NTR was built using the following PKHeX commit:**
+  - Number: 9106896
+  - Name: Update 170318
+  - Commit ID: 910689690931abb0fd0978ef2ad07d13126175f6
+  - Date: 17/03/2017 11:27:59 p. m.
+  - URL: https://github.com/kwsch/PKHeX/commit/910689690931abb0fd0978ef2ad07d13126175f6
