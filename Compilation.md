@@ -31,6 +31,5 @@ PKMN-NTR also uses the following dependencies, if you have the NuGet package man
 - **Current stable version of PKMN-NTR was built using the following PKHeX commit:**
   - Number: 9106896
   - Name: Update 170318
-  - Commit ID: 910689690931abb0fd0978ef2ad07d13126175f6
+  - Commit ID: [910689690931abb0fd0978ef2ad07d13126175f6](https://github.com/kwsch/PKHeX/commit/910689690931abb0fd0978ef2ad07d13126175f6)
   - Date: 17/03/2017 11:27:59 p. m.
-  - URL: https://github.com/kwsch/PKHeX/commit/910689690931abb0fd0978ef2ad07d13126175f6
