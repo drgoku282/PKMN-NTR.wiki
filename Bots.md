@@ -12,7 +12,7 @@ PKMN-NTR has scripts to perform certain actions in the game without the user's i
 
 # Instructions for all bots and Remote Controls
 
-1. Download the InputRedirection CIA from [here](https://github.com/Stary2001/InputRedirection/releases/lates). The PC client is not needed.
+1. Download the InputRedirection CIA from [here](https://github.com/Stary2001/InputRedirection/releases/latest). The PC client is not needed.
 2. Install the CIA.
 3. Start NTR-CFW (Use Mode3 if using a Gen 7 game in an old 3DS).
 4. Run the installed CIA to patch the HID module.
