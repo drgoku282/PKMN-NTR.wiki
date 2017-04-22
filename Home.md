@@ -13,7 +13,7 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
 3. Start NTR-CFW (Use Mode-3 if you want to use a Gen 7 game in an old 3DS).
 4. If you want to use bots, enable InputRedirection.
 4. Open your game, both retail and digital version are supported.
-5. Enable the NTR debugger.
+5. Enable the NTR debugger by holding X and Y together.
 6. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
 7. Connect to Internet.
 8. In your computer, start PKMN-NTR.exe.
