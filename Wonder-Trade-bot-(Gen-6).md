@@ -1,5 +1,5 @@
 # Introduction
-This script will try Wonder Trade the amount of pokémon in the "# trades" box, starting from the selected box and slot number. Any empty slot will be ignored but still counted towards the total of trades. The information of the Pokémon which will be traded and the received pokémon will appear in the Edit tabs.
+This script will try Wonder Trade the amount of Pokémon in the "# trades" box, starting from the selected box and slot number. Any empty slot will be ignored but still counted towards the total of trades. The information of the Pokémon which will be traded and the received Pokémon will appear in the Edit tabs.
 
 # Usage
 
@@ -14,14 +14,14 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 ## Options
 - **Pokémon source**:
-  - _PC Boxes_: The bot will trade pokémon from the boxes on your game.
+  - _PC Boxes_: The bot will trade Pokémon from the boxes on your game.
   - _Wonder Trade Folder_: When you run the bot a folder called "Wonder Trade" is created, if you put some .pk7 files inside, it the program will read them and write them to the game to Trade. This will loop through all valid files it finds.
-  - _WT Folder (Random)_: Same as above, but every time, it will select a .pk7 file in the "Wonder Trade folder" at random.
+  - _WT Folder (Random)_: Same as above, but every time, it will select a .pk6 file in the "Wonder Trade folder" at random.
 - **After trading**: None of the following features are enabled when the bot is running on endless mode.
   - _Dump Boxes_: This will dump all the boxes in the game in a file inside the "Wonder Trade" folder with a similar name as the backup. This option doesn't affect or is affected by the other three.
   - _Do nothing_: The name explains everything.
   - _Restore backup_: This will restore all the boxes using the backup done when the bot was started.
-  - _Delete traded pokémon_: All obtained pokémon will be deleted from the PC.
+  - _Delete traded Pokémon_: All obtained Pokémon will be deleted from the PC.
 - **Run endlessly**: When the trades count reaches zero, it will reset all fields to the values they had when the bot was started, the only way to stop in this mode is using the "Stop Bot" button or a bot crash. The _After trading_ options are unavailable in this mode.
 
 # Notes
@@ -35,6 +35,6 @@ This script will try Wonder Trade the amount of pokémon in the "# trades" box, 
 
 ## Known issues
 The bot will break in the following situations:
-- The received pokémon has the same PID as the one you're sending (Extremely unlikely).
+- The received Pokémon has the same PID as the one you're sending (Extremely unlikely).
 - Communication errors, of any kind.
-- The pokémon cannot be traded due special ribbons or being illegal. It's up to the user to make sure their pokémon can be traded.
+- The Pokémon cannot be traded due special ribbons or being illegal. It's up to the user to make sure their Pokémon can be traded.
