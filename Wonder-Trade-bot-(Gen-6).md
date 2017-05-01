@@ -15,7 +15,7 @@ This script will try Wonder Trade the amount of Pokémon in the "# trades" box, 
 ## Options
 - **Pokémon source**:
   - _PC Boxes_: The bot will trade Pokémon from the boxes on your game.
-  - _Wonder Trade Folder_: When you run the bot a folder called "Wonder Trade" is created, if you put some .pk7 files inside, it the program will read them and write them to the game to Trade. This will loop through all valid files it finds.
+  - _Wonder Trade Folder_: When you run the bot a folder called "Wonder Trade" is created, if you put some .pk6 files inside, it the program will read them and write them to the game to Trade. This will loop through all valid files it finds.
   - _WT Folder (Random)_: Same as above, but every time, it will select a .pk6 file in the "Wonder Trade folder" at random.
 - **After trading**: None of the following features are enabled when the bot is running on endless mode.
   - _Dump Boxes_: This will dump all the boxes in the game in a file inside the "Wonder Trade" folder with a similar name as the backup. This option doesn't affect or is affected by the other three.
