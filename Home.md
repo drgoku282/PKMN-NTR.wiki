@@ -12,13 +12,14 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
 2. Look for your 3DS' IP address using FBI or Homebrew.
 * Through FBI: Remote Install > Receive URLs over the network
 * Through Homebrew: Press Y in Homebrew screen.
-3. Install and start NTR-CFW (Use Mode-3 if you want to use a Gen 7 game in an old 3DS).
-4. If you want to use bots, enable InputRedirection (Mode-3).
-4. Open your game, both retail and digital version are supported.
-5. Enable the NTR debugger by holding X and Y together.
-6. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
-7. Connect to Internet.
-8. In your computer, start PKMN-NTR.exe.
-9. Input the IP Address of your Nintendo 3DS.
-10. Click on the _Connect_ button
-11. Enjoy the application!
+3. If you want to use bots, install and launch InputRedirection (Mode-3).
+4. Install and start NTR-CFW (Use Mode-3 if you want to use a Gen 7 game in an old 3DS).
+* This may take a few tries if launching with InputRedirection
+5. Open your game, both retail and digital version are supported.
+6. Enable the NTR debugger by holding X and Y together.
+7. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
+8. Connect to Internet.
+9. In your computer, start PKMN-NTR.exe.
+19. Input the IP Address of your Nintendo 3DS.
+11. Click on the _Connect_ button
+12. Enjoy the application!
