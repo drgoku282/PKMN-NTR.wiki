@@ -10,8 +10,8 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
 
 1. **Read the wiki**
 2. Look for your 3DS' IP address using FBI or Homebrew:
-  * FBI: Remote Install > Receive URLs over the network.
-  * Homebrew: Press Y in Homebrew screen.
+    * FBI: Remote Install > Receive URLs over the network.
+    * Homebrew: Press Y in Homebrew screen.
 3. If you want to use bots, install and launch InputRedirection (Mode-3 for old 3DS on Gen 7 games).
 4. Install and start NTR-CFW (Mode-3 for old 3DS on Gen 7 games, this may take a few tries if launching with InputRedirection.)
 5. Open your game, both retail and digital version are supported.
