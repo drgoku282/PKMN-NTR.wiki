@@ -107,6 +107,8 @@ See [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Bots) of the wiki for
 
 If you need instructions for building a filter to use with the Breeding and Soft-reset bots see [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
 
+Also you can create your own Mini-bots by using the [Script Builder](https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder).
+
 ***
 
 **_Why the bot stopped working suddenly?_**
