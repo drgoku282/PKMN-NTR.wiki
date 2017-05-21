@@ -2,6 +2,7 @@
   * [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7)
   * [Filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters)
   * [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Bots)
+    * [Script Builder](https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder)
     * [Breeding (Gen 6)](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-6))
     * [Breeding (Gen 7)](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-7))
     * [Wonder Trade (Gen 6)](https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-6))
