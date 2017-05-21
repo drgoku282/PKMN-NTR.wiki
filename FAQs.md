@@ -1,8 +1,6 @@
 # Frequently Asked Questions
 
-Here is a list of common questions that users have and their answers. Please read this page before asking questions.
-
-_**These questions may only apply to 3.0 version or higher, but it's currently on development, ask on the GBATemp thread for support for 2.* versions.**_
+Here is a list of common questions that users have and their answers. Please read this page before asking anything.
 
 ***
 
@@ -30,8 +28,8 @@ Yes, .NET Framework 4.6 is needed, Windows 10 users have it already installed wi
 - Pokémon Y (Ver. 1.5)
 - Pokémon Omega Ruby (Ver. 1.4)
 - Pokémon Alpha Sapphire (Ver. 1.4)
-- Pokémon Sun (Ver. 1.1
-- Pokémon Moon (Ver. 1.1)
+- Pokémon Sun (Ver. 1.2)
+- Pokémon Moon (Ver. 1.2)
 
 Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported. There might be issues when using Pokémon Sun and Moon in Old 3DS with NTR-Mode3.
 
@@ -59,13 +57,19 @@ Just drag and drop the file onto the tabs, and use the Write or the Clone functi
 
 **_The program doesn't connect with the game, what can I do?_**
 
-Make sure you started NTR and enabled the debugger. Also you must be online in-game (use the PSS or Festival Plaza). Also, you need to disable any other NTR features like cheats, plugins, NTR Viewer and InputRedirection Client on the PC.
+Make sure you started NTR and enabled the debugger and your IP is correct. Also you must be online in-game (use the PSS or Festival Plaza). Also, you need to disable any other NTR features like cheats, plugins, NTR Viewer and InputRedirection Client on the PC.
+
+***
+
+**_Which NTR version should I use?_**
+
+As far I know, versions 3.2 through 3.5 will work, if you have problems feel free to contact me. Remeber that you must use Mode-3 to use PKMN-NTR with a Generation 7 game on an old 3DS.
 
 ***
 
 **_Why the party cannot be edited?_**
 
-The game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by modifying a value in the source code and recompiling it.
+At least in Generation 6, the game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by modifying a value in the source code and recomplile the application.
 
 ***
 
@@ -129,6 +133,12 @@ No, it seems to be an error on NTR. The black screen can occur at any time, some
 
 ***
 
+**_How can I use the program to work with illegal pokémon?_**
+
+I will not release a version of the program which enables the injection or trade of illegal pokémon, however, you can aslo modify a single line in the program to make the program ignore the legality check.
+
+***
+
 **_I think you can implement an awesome new feature to the program, how can I contact you aobut this?_**
 
 Feel free to ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/) or by opening an issue in this site. However certain functions will not be implemented because they are impractical for the program (see next question).
@@ -155,4 +165,4 @@ PKMN-NTR has PKHeX as dependency, you need to have both source files in order to
 
 **_I found a bug in the program, how can I report it?_**
 
-You can post a message in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/) or you can also open an issue in this site.
+The best way to keep on touch about bugs, suggestions, etc. is by opening an [issue](https://github.com/drgoku282/PKMN-NTR/issues) in this site. You can also post a message in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/).
