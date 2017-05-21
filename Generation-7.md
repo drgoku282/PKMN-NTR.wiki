@@ -1,7 +1,10 @@
 Starting with version 2.0 PKMN-NTR supports _Pokémon Sun_ and _Pokémon Moon_ with all functions that are available in Generation 6 games. Please read the instructions before using this application with your games.
 
-- **Keep in mind that Generation 7 support on Old 3DS using Mode3-NTR is being tested, there might be some issues.** Enable the debugger **after** the game is started.
-- Update 1.1 is mandatory otherwise the bots will not work.
+- **Mode-3 NTR/Input Redirecition is needed to use PKMN-NTR in an old 3DS**. Enable the debugger **after** the game is started.
+- Update compatibility:
+    - 1.0: No support in a stable release, preview versions from 2.0-alpha1 to 2.0-RC5 might work. You need to compile them yourself.
+    - 1.1: Use PKMN-NTR 2.0 up to 3.3.
+    - 1.2: Use PKMN-NTR 3.4 or higher
 - Unlike Generation 6 games, Pokémon Sun and Moon cannot be connected to the internet during normal gameplay, so after starting the application or performing any kind of reset you **must** connect PKMN-NTR at any of the following points:
   - Title Screen.
   - Continue / Mystery Gift / Live Competition Screen.
