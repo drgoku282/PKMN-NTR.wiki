@@ -28,7 +28,4 @@ PKMN-NTR also uses the following dependencies, if you have the NuGet package man
 - Don't use the Mono- build settings.
 - The latest stable version of PKHeX.Core is used for building, if you user newer commits there might be some bugs or the program will not compile at all.
 - To revert to a previous commit, open PKHeX source in Visual Studio, go to _Team Explorer_, select _Sync_. Pull all recent commits and then go to _Actions_ -> _View History_. Search for the commit listed below and reset your local repository deleting all changes.
-- **Current stable version of PKMN-NTR was built using the following PKHeX commit:**
-  - Commit ID: [910689690931abb0fd0978ef2ad07d13126175f6](https://github.com/kwsch/PKHeX/commit/910689690931abb0fd0978ef2ad07d13126175f6)
-  - Name: Update 170318
-  - Date: 17/03/2017 11:27:59 p. m.
+- **To see the commit used in certain version of PKHeX, see the changelog of the release.**
