@@ -22,6 +22,7 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
     5. Start NTR-CFW
     6. Enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
     7. Open your game, both retail and digital version are supported.
+    8. If you see a message saying "An error has occurred. Communication failed", you can safely continue and ignore the error.
 8. **If you are NOT running Luma3DS v8.0 or newer**
     1. Start NTR-CFW
     2. Enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
