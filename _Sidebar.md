@@ -1,6 +1,7 @@
 * [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR/wiki)
   * [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7)
   * [Filters](https://github.com/drgoku282/PKMN-NTR/wiki/Filters)
+  * [Event Handler](https://github.com/drgoku282/PKMN-NTR/wiki/Event-Handler)
   * [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Bots)
     * [Script Builder](https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder)
     * [Breeding (Gen 6)](https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-6))
