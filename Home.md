@@ -17,7 +17,7 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
 7. **If you are running Luma3DS v8.0 or newer**
     1. Hold `Left + Down + Select` to open the Rosalina menu
     2. Select `Debugger options...`
-    3. Select `Enable debugger`
+    3. Select `Enable debugger` (This enables the new Luma3DS Wifi Keep-alive feature)
     4. Press B three times to exit back to the home screen
     5. Start NTR-CFW
     6. Enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
