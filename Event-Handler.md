@@ -6,4 +6,4 @@ For this reason, the event handler settings have been pre-populated with command
 
 To customize the commands that run for each event, open the Tools tab in PKMN-NTR, and click the Event Handler button. A command line can be configured for each event. Click Apply to save changes. Commands are saved to a text file, so that PKMN-NTR can re-populate the commands after being closed and re-opened.
 
-To begin polling for party data, click the "Start Polling" button in the Tools tab. Every 5 seconds, party data is read, and commands are run, if appropriate. Click "Stop Polling" to stop polling the game for data.
+If not connected already, make sure you are connected to your 3DS. To begin polling for party data, click the "Start Polling" button in the Tools tab. Every 5 seconds, party data is read, and commands are run, if appropriate. Click "Stop Polling" to stop polling the game for data.
