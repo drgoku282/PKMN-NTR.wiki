@@ -69,7 +69,7 @@ As far I know, versions 3.2 through 3.5 will work, if you have problems feel fre
 
 **_Why the party cannot be edited?_**
 
-At least in Generation 6, the game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by modifying a value in the source code and recomplile the application.
+At least in Generation 6, the game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by starting the application from a command window with the "-party" argument.
 
 ***
 
@@ -137,7 +137,7 @@ No, it seems to be an error on NTR. The black screen can occur at any time, some
 
 **_How can I use the program to work with illegal pokémon?_**
 
-I will not release a version of the program which enables the injection or trade of illegal pokémon, however, you can aslo modify a single line in the program to make the program ignore the legality check.
+Start the program from a command window with the "-hax" argument. Remember, you can be banned at any time for using illegal pokémon, and the ban can be permanent.
 
 ***
 
