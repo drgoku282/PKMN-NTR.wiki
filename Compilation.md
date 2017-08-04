@@ -26,6 +26,6 @@ PKMN-NTR also uses the following dependencies, if you use Visual Studio, it shou
 ### Notes
 - Development is being made on Microsoft Visual Studio 2017 (2015 should work too).
 - Don't use the Mono- build settings.
-- The latest stable version of PKHeX.Core and PKHeX.WinForms is used for building, if you user newer commits there might be some bugs or the program will not compile at all.
+- The latest stable version of PKHeX.Core and PKHeX.WinForms is used for building, if you use newer commits there might be some bugs or the program will not compile at all.
 - To revert to a previous commit, open PKHeX source in Visual Studio, go to _Team Explorer_, select _Sync_. Pull all recent commits and then go to _Actions_ -> _View History_. Search for the commit listed below and reset your local repository deleting all changes.
 - **To see the commit used in certain version of PKHeX, see the changelog of the release.**
