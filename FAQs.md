@@ -12,7 +12,7 @@ PKMN-NTR is a On-the-air (OTA) memory editing program for Pokémon games on the 
 
 **_Why not just use PKHeX?_**
 
-PKMN-NTR allows changes while the game is running, which means you don't need to save, close the game, export the savegame, etc. every time you want to view or edit something. What's more, you can view data that isn't kept in a save file, such as wild Pokémon encounters, your trade partner's Pokémon or single-player opponent's Pokémon.
+PKMN-NTR allows changes while the game is running, which means you don't need to save, close the game, export the savegame, transfer the save file to your computer, etc. every time you want to view or edit something. And you will be able view data that isn't kept in a save file, such as wild Pokémon encounters or RNG seeds.
 
 ***
 
@@ -59,17 +59,19 @@ Just drag and drop the file onto the tabs, and use the Write or the Clone functi
 
 Make sure you started NTR and enabled the debugger and your IP is correct. Also you must be online in-game (use the PSS or Festival Plaza). Also, you need to disable any other NTR features like cheats, plugins, NTR Viewer and InputRedirection Client on the PC.
 
+You can also try to connect during the Intro Cutscene, Main Title, Load Game screen or in the Home Menu while the game is open.
+
 ***
 
 **_Which NTR version should I use?_**
 
-As far I know, versions 3.2 through 3.5 will work, if you have problems feel free to contact me. Remeber that you must use Mode-3 to use PKMN-NTR with a Generation 7 game on an old 3DS.
+As far I know, versions 3.2 through 3.6 will work, if you have problems feel free to ask. Remember that you must use Mode-3 to use PKMN-NTR with a Generation 7 game on an old 3DS.
 
 ***
 
 **_Why the party cannot be edited?_**
 
-At least in Generation 6, the game handles the party data in a weird manner whenever the party members are switched. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by starting the application from a command window with the "-party" argument.
+At least in Generation 6, party data behavior in the ram is weird when the members are switched or when you deposit or withdraw pokémon from the PC. The slots that are shown in-game might not be the same as the ones in the memory, and writing to an incorrect slots might cause unexpected behavior, that's the reason the party editing has been disabled. However, if you know what you're doing, you can enable this function by starting the application from a command window with the "-party" argument.
 
 ***
 
@@ -111,7 +113,7 @@ Also you can create your own Mini-bots by using the [Script Builder](https://git
 
 ***
 
-**_Why the bot stopped working suddenly?_**
+**_Why did the bot stop working suddenly?_**
 
 Although there are lots of check to make the bot running as consistently as possible, the bot it's not perfect and can hang at any time, mostly due Wi-Fi communication lag. Your best bet is stop the bot and/or restarting the application and try again. If the error repeats frequently in the same situation, you should report it on GBATemp or by opening an issue in this site. Remember to keep the log if you're asked for it.
 
@@ -119,7 +121,7 @@ Although there are lots of check to make the bot running as consistently as poss
 
 **_After I stopped a bot, the 3DS' buttons and/or touchscreen doesn't respond, but the game seems to be running fine, how can I fix this?_**
 
-Do not worry, just send any command from the _Controls_ tab to unfreeze the controls.
+Do not worry, just open the _Remote Controls_ tool and send some commands to fix it.
 
 ***
 
@@ -131,7 +133,7 @@ Close the application (will ask for confirmation), press the _Disconnect_ button
 
 **_While using the Soft-reset bot, after a soft-reset the 3DS gets stuck on a black screen, can it be fixed?_**
 
-No, it seems to be an error on NTR. The black screen can occur at any time, sometimes after a couple of soft-restes, some times it might be after thousands of them. Sadly it is something that might not be possible to be fixed.
+No, it seems to be an error on NTR. The black screen can happen at any time, even after a couple of soft-restes and sometimes it might take over 9000 resets. Sadly it is impossible to predict and it might never be fixed, but using newer versions of the program and NTR might help.
 
 ***
 
@@ -149,7 +151,8 @@ Feel free to ask in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-mem
 
 **_Which features will not be implemented?_**
 
-- Support for Gen I Virtual Console or DS games.
+- Support for games from older generations. Virtual Console games support is possible, but will not be implemented by me. DS games support is impossible.
+- Support for ROM Hacks.
 - Anything that involves fishing.
 - Pokédex manipulation.
 - Dumping opponent team during a battle.
