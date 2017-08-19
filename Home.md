@@ -17,7 +17,7 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
 6. Enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
 7. Open your game, both retail and digital version are supported.
 8. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
-9. Connect to Internet.
+9. Connect to Internet. Alternatively, you can connect during the intro cutscene / main title screen / load game screen or in the Home Menu while the game is open.
 10. In your computer, start PKMN-NTR.exe.
 11. Input the IP Address of your Nintendo 3DS.
 12. Click on the _Connect_ button
