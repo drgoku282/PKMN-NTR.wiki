@@ -1,3 +1,5 @@
+**Note: This function is available but not really tested in Ultra Sun / Ultra Moon. Open a issue if you find some problems.**
+
 The event handler is a feature that will continuously poll for Pokemon party data, and execute custom commands when certain events happen. Currently, the only two supported events are when Pokemon party slots change, and when a party Pokemon's HP reaches zero.
 
 The intended purpose of the event handler is to copy sprite image files on the local computer, such that they match the current party of Pokemon. This is especially useful for Twitch streamers, because streaming software such as OBS can be configured to watch for image file changes, and update a stream's visual layout automatically.
