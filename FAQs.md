@@ -30,8 +30,10 @@ Yes, .NET Framework 4.6 is needed, Windows 10 users have it already installed wi
 - Pokémon Alpha Sapphire (Ver. 1.4)
 - Pokémon Sun (Ver. 1.2)
 - Pokémon Moon (Ver. 1.2)
+- Pokémon Ultra Sun (Ver 1.0)
+- Pokémon Ultra Moon (Ver 1.0)
 
-Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported. There might be issues when using Pokémon Sun and Moon in Old 3DS with NTR-Mode3.
+Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported. There might be issues when using Generation 7 games in Old 3DS with NTR-Mode3.
 
 ***
 
@@ -107,9 +109,7 @@ See [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Bots) of the wiki for
   - [Generation 6](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-6))
   - [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-7))
 
-If you need instructions for building a filter to use with the Breeding and Soft-reset bots see [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Filters).
-
-Also you can create your own Mini-bots by using the [Script Builder](https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder).
+If you need instructions for building a filter to use with the Breeding and Soft-reset bots see [this page](https://github.com/drgoku282/PKMN-NTR/wiki/Filters). Also, you can create your own Mini-bots by using the [Script Builder](https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder).
 
 ***
 
@@ -170,4 +170,4 @@ PKMN-NTR has PKHeX as dependency, you need to have both source files in order to
 
 **_I found a bug in the program, how can I report it?_**
 
-The best way to keep on touch about bugs, suggestions, etc. is by opening an [issue](https://github.com/drgoku282/PKMN-NTR/issues) in this site. You can also post a message in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/).
+The best way to keep on touch about bugs, suggestions, etc. is by opening an [issue](https://github.com/drgoku282/PKMN-NTR/issues) in this site. You can also post a message in [GBATemp](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pok%C3%A9mon-games-wip.448588/). Remeber to keep the log if you're asked for it.
