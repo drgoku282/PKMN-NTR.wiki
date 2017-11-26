@@ -1,5 +1,5 @@
 # PKMN-NTR
-Welcome to the PKMN-NTR wiki! This is a on-the-air save-editing and bot application for Pokémon games (X, Y, Omega Ruby, Alpha Sapphire, Sun and Moon).
+Welcome to the PKMN-NTR wiki! This is a on-the-air save-editing and bot application for Pokémon games (X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun and Ultra Moon).
 
 **Please read the wiki carefully before using the application!** Also delete any NTR cheat plugins before using this application, specially when you're going to use the Bots.
 
