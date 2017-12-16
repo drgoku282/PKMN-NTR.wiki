@@ -30,8 +30,8 @@ Yes, .NET Framework 4.6 is needed, Windows 10 users have it already installed wi
 - Pokémon Alpha Sapphire (Ver. 1.4)
 - Pokémon Sun (Ver. 1.2)
 - Pokémon Moon (Ver. 1.2)
-- Pokémon Ultra Sun (Ver 1.0)
-- Pokémon Ultra Moon (Ver 1.0)
+- Pokémon Ultra Sun (Ver 1.1)
+- Pokémon Ultra Moon (Ver 1.1)
 
 Having the latest update is mandatory, otherwise the bots will not work. Virtual Console and Nintendo DS games will never be supported. There might be issues when using Generation 7 games in Old 3DS with NTR-Mode3.
 
