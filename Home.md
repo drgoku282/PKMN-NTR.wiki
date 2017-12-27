@@ -14,7 +14,7 @@ This guide will assume you can run a CFW like Luma3DS and also, you can use NTR-
     * Homebrew: Press Y in Homebrew screen.
 3. If you want to use bots, install and launch InputRedirection (Mode-3 for old 3DS on Gen 7 games).
 4. Start NTR-CFW (Use Mode-3 for Old 3DS on Gen 7 games, this may take a few tries if launching with InputRedirection).
-6. Enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
+6. While in-game, enable the NTR debugger by holding X and Y together. (This may be done automatically for you, if you have a newer version of BootNTR Selector)
 7. Open your game, both retail and digital version are supported.
 8. Go to PSS / Festival Plaza (see the [Generation 7](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) page for more options).
 9. Connect to Internet. Alternatively, you can connect during the intro cutscene / main title screen / load game screen or in the Home Menu while the game is open.
