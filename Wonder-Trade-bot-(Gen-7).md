@@ -38,7 +38,7 @@ Start position for Ultra Sun / Ultra Moon:
 
 - This bot will assume that you've unlocked all 32 boxes on your game.
 - Empty spaces will be skipped by the application but still counted towards the total.
-- A backup of your boxes is created every time this bot is stared. It will be stored inside the "Wonder Trade" folder. The filename contains a time stamp with the following format: "WTBefore-YYYYMMDDHHMMSS.ek7".
+- A backup of your boxes is created every time this bot is started. It will be stored inside the "Wonder Trade" folder. The filename contains a time stamp with the following format: "WTBefore-YYYYMMDDHHMMSS.ek7".
 
 ## Untested features
 - Trade evolution handling in Ultra Sun / Ultra Moon, I haven't got one yet so nothing to test. Expect the bot to break in this case.
