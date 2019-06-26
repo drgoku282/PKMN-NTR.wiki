@@ -193,3 +193,6 @@ Utilisation
 7. Si vous élevez dans ROSA (Rubis Oméga ou Saphir Alpha), et que vous avez changé la position des cases "Ranger Boîtes" ("Organize Boxes") avec Annette, changez-la dans le programme (Assurez-vous que "Top" est coché). Sélectionnez également la pension appropriée qui sera utilisée.
 8. Appuyez sur le bouton "Exécuter" ("Run").
 9. Attendez jusqu'à que le bot ait terminé.
+
+![XY Daycare](http://i.imgur.com/eXhb3ez.png) ![ORAS Daycare 1](http://i.imgur.com/JcbKlsu.png) ![ORAS Daycare 2](http://i.imgur.com/4txXHyO.png)
+
