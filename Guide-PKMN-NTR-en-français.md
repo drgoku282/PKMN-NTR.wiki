@@ -7,7 +7,7 @@ _Seuls les images n'ont pas été traduites. Comme PKMN-NTR est en anglais, j'ai
 * [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais/_edit#7g)
 * [Filtres](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres)
 * [Gestionnaire d'événements](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#gestionnaire-d%C3%A9v%C3%A9nements)
-* Bots
+* [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bots)
  1. Constructeur de scripts
  1. Bot d'élevage (6G)
  1. Bot échange miracle (6G)
