@@ -13,8 +13,8 @@ Ce guide suppose que vous pouvez utiliser un CFW comme Luma3DS et que vous pouve
 3. Si vous voulez utiliser des bots, installez et lancez InputRedirection (Mode-3 pour les anciens 3DS sur les jeux de la 7G).
 4. Lancez NTR-CFW (Utilisez le mode 3 pour les anciens 3DS sur les jeux de la 7G, cela peut prendre quelques essais si vous lancez avec InputRedirection).
 5. Pendant le jeu, activez le débogueur NTR en maintenant X et Y ensemble. (Ceci peut être fait automatiquement pour vous, si vous avez une version plus récente de BootNTR Selector)
-6. Ouvrez votre jeu, la version commerciale et la version numérique sont prises en charge.
-7. Allez à PSS / Festival Plaza (voir la page 7G (https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) pour plus d'options).
+6. Ouvrez votre jeu, la version commerciale (physique) et la version numérique sont prises en charge.
+7. Allez au PSS / Place festival (voir la page 7G (https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7) pour plus d'options).
 8. Connectez-vous à Internet. Alternativement, vous pouvez vous connecter pendant l'intro cutscene / écran de titre principal / écran de chargement du jeu ou dans le menu d'accueil lorsque le jeu est ouvert.
 9. Dans votre ordinateur, lancez PKMN-NTR.exe.
 10. Entrez l'adresse IP de votre Nintendo 3DS.
