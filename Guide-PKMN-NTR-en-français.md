@@ -169,18 +169,18 @@ Lorsque vous ouvrez cet outil, il affichera une interface similaire à celle de 
 * Joystick : Il est manipulé en pourcentage de son mouvement complet, il va de -100% (vers le bas ou vers la gauche) à 100% (vers le haut ou vers la droite). Le C-stick n'est pas supporté. Cliquez sur le bouton "Contrôle du joystick" ("Control Stick") pour ajouter la commande.
 * Si vous maintenez certaines touches en cliquant sur la commande, vous pouvez modifier leur comportement :
     * Aucune touche n'est enfoncée :
-        * Boutons : Appuyez sur le bouton et relâchez-le.
-        * Écran tactile : Touchez l'écran et relâchez.
-        * Contrôle : Déplacer et relâcher.
+        * Boutons : Appuie sur le bouton et le relâche.
+        * Écran tactile : Touche l'écran et le relâche.
+        * Contrôle du joystick : Déplace et relâche.
     * Touche Shift :
         * Boutons : Appuie sur le bouton pendant un certain temps et le relâche.
         * Écran tactile : Touche l'écran, le maintien enfoncé pendant un certain temps et le relâche.
-        * Joystick : Déplace le joystick, le maintien enfoncé pendant un certain temps et le relâche.
+        * Contrôle du joystick : Déplace le joystick, le maintien enfoncé pendant un certain temps et le relâche.
         * Le temps est réglé en utilisant le champ "Option" ("Option"), les unités sont en millisecondes.
     * Touche Ctrl :
         * Boutons : Appuie sur le bouton et le maintien enfoncé.
         * Écran tactile : Touche l'écran, puis le maintien enfoncé.
-        * Joystick : Déplace et maintien le joystick.
+        * Contrôle du joystick : Déplace et maintien le joystick.
         * Pour relâcher le bouton/écran tactile/joystick, envoyez n'importe quel autre commande, ou envoyez la commande de relâchement pour chaque type.
 * Délai : Ne fait rien pendant un certain temps défini en utilisant le champ "Option" ("Option"), les unités sont en millisecondes.
 * Boucle : Cette commande ajoutera deux instructions à la liste et tout ce qui se trouve entre les deux sera répété un certain nombre de fois. De plus, afin d'avoir des boucles imbriquées, tous les blocs de boucles ont un numéro d'identification qui est utilisé pour les garder en mémoire. Le nombre de fois que les actions seront répétées est défini par le champ "Boucles" ('Loops"), et le numéro d'identification est défini par le champ 'Option" ("Option"). Le programme est assez intelligent pour vérifier si vous avez une autre boucle avec le même ID.
