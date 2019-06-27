@@ -2,19 +2,20 @@ _Ceci est une traduction du Wiki original. Je n'ai pas contribué à la concepti
 _Seuls les images n'ont pas été traduites. Comme PKMN-NTR est en anglais, j'ai laissé entre guillemets et parenthèses l'équivalent dans PKMN-NTR de chacune des options traduites par moi._
 
 **Sommaire :** 
-* [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais/_edit#pkmn-ntr)
-* [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais/_edit#7g)
+* [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#pkmn-ntr)
+* [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#7g)
 * [Filtres](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres)
 * [Gestionnaire d'événements](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#gestionnaire-d%C3%A9v%C3%A9nements)
 * [Bots](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bots)
- 1. Constructeur de scripts
- 1. Bot d'élevage (6G)
- 1. Bot échange miracle (6G)
- 1. Bot échange miracle (7G)
- 1. Bot de Soft-Reset (6G)
- 1. Bot de Soft-Reset (7G)
-* Compilation
-* FAQ
+ 1. [Constructeur de scripts](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#constructeur-de-scripts)
+ 1. [Bot d'élevage (6G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-6g)
+ 1. [Bot d'élevage (7G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-7g)
+ 1. [Bot échange miracle (6G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-6g)
+ 1. [Bot échange miracle (7G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-7g)
+ 1. [Bot de Soft-Reset (6G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-6g)
+ 1. [Bot de Soft-Reset (7G)](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-7g)
+* [Compilation](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#compilation)
+* [FAQ](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#foire-aux-questions)
 
 ***
 
@@ -276,14 +277,14 @@ Ce script va commencer à produire des œufs à partir de la pension et à les d
 
 **Introduction**
 
-Ce script va essayer d'échanger la quantité de Pokémon dans la case "# d'échanges ("# trades"), à partir de la boîte sélectionnée et le numéro de place. Toute place vide sera ignorée mais sera quand même compté dans le total des échanges. Les informations des Pokémon qui seront échangés et des Pokémon reçus apparaîtront dans l'onglets "Edition" ("Edit").
+Ce script va essayer d'échanger la quantité de Pokémon de la case "# d'échanges" ("# trades"), à partir de la boîte sélectionnée et le numéro de place. Toute place vide sera ignorée mais sera quand même compté dans le total des échanges. Les informations des Pokémon qui seront échangés et des Pokémon reçus apparaîtront dans l'onglets "Edition" ("Edit").
 
 **Utilisation**
 
 1. Démarrez PKMN-NTR avec InputRedirection comme d'habitude.
 2. Déterminez les Pokémon qui seront échangés, vous aurez besoin de leur boîte, de leur emplacement et du nombre de Pokémon qui seront envoyés.
 3. Saisissez les options souhaitées pour le bot dans les autres champs.
-4. Ouvrez le menu PSS, identifiez l'écran sur lequel vous pouvez appuyer sur le bouton "Échange miracle" ("Wonder Trade"). Voir l'image ci-dessous pour référence.
+4. Ouvrez le menu PSS, identifiez l'écran sur lequel vous pouvez appuyer sur le bouton "Échange miracle" ("Wonder Trade"). Voir l'image ci-dessous comme référence.
 5. Cliquez sur le bouton "Exécuter" ("Run").
 6. Attendez que le message "Fini" ("Finished") s'affiche.
 
