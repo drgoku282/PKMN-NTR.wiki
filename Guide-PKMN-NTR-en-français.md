@@ -1,4 +1,3 @@
-en cours...
 _Ceci est une traduction du Wiki original. Je n'ai pas contribué à la conception de PKMN-NTR._
 _Seuls les images n'ont pas été traduites. Comme PKMN-NTR est en anglais, j'ai laissé entre guillemets et parenthèses l'équivalent dans PKMN-NTR de chacune des options traduites par moi._
 
@@ -177,8 +176,8 @@ Lorsque vous ouvrez cet outil, il affichera une interface similaire à celle de 
     * Touche Ctrl :
         * Boutons : Appuie sur le bouton et le maintien enfoncé.
         * Écran tactile : Touche l'écran, puis le maintien enfoncé.
-        * Joystick : Déplacez et maintenez le bâton.
-        * Pour relâcher le bouton/écran tactile/joystick, envoyez n'importe quel autre commande, ou envoyez la commande de relâchement de chaque type.
+        * Joystick : Déplace et maintien le joystick.
+        * Pour relâcher le bouton/écran tactile/joystick, envoyez n'importe quel autre commande, ou envoyez la commande de relâchement pour chaque type.
 * Délai : Ne fait rien pendant un certain temps défini en utilisant le champ "Option" ("Option"), les unités sont en millisecondes.
 * Boucle : Cette commande ajoutera deux instructions à la liste et tout ce qui se trouve entre les deux sera répété un certain nombre de fois. De plus, afin d'avoir des boucles imbriquées, tous les blocs de boucles ont un numéro d'identification qui est utilisé pour les garder en mémoire. Le nombre de fois que les actions seront répétées est défini par le champ "Boucles" ('Loops"), et le numéro d'identification est défini par le champ 'Option" ("Option"). Le programme est assez intelligent pour vérifier si vous avez une autre boucle avec le même ID.
 Vous pouvez également organiser les instructions en utilisant les commandes suivantes :
@@ -565,17 +564,22 @@ La valeur d'ID indiquée dans votre Passeport Formateur est générée à partir
 
 Voir cette page (https://github.com/drgoku282/PKMN-NTR/wiki/Bots) du wiki pour les instructions générales. Si vous cherchez ou des instructions spécifiques pour chaque bot voir :
 
-**Bot d'élevage**
+**Bot d'élevage ("Breeding bot")**
 
-6G ("Generation 6") (https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-6))
-7G ("Generation 7") (https://github.com/drgoku282/PKMN-NTR/wiki/Breeding-bot-(Gen-7))
-Bot d'Échange Miracle ("Wonder Trade bot")
-6G ("Generation 6") (https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-6))
-7G ("Generation 7") (https://github.com/drgoku282/PKMN-NTR/wiki/Wonder-Trade-bot-(Gen-7))
+[6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-6g) ("Generation 6")
+[7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-7g) ("Generation 7")
+
+**Bot d'Échange Miracle ("Wonder Trade bot")**
+
+[6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-6g) ("Generation 6")
+[7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-7g) ("Generation 7")
+
 Bot de Soft-reset ("Soft-reset bot")
-6G ("Generation 6") (https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-6))
-7G ("Generation 7") (https://github.com/drgoku282/PKMN-NTR/wiki/Soft-reset-bot-(Gen-7))
-Si vous avez besoin d'instructions pour construire un filtre à utiliser avec les bots d'élevage et de Soft-Reset, consultez cette page (https://github.com/drgoku282/PKMN-NTR/wiki/Filters). Vous pouvez également créer vos propres mini-bots en utilisant le "Constructeur de Scripts" ("Script Builder") (https://github.com/drgoku282/PKMN-NTR/wiki/Script-Builder).
+
+[6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-6g) ("Generation 6")
+[7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-7g) ("Generation 7")
+
+Si vous avez besoin d'instructions pour construire un filtre à utiliser avec les bots d'élevage et de Soft-Reset, consultez [cette âge](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres). Vous pouvez également créer vos propres mini-bots en utilisant le "[Constructeur de Scripts](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#constructeur-de-scripts)" ("Script Builder").
 
 **Pourquoi le bot s'est-il arrêté de fonctionner soudainement ?**
 
