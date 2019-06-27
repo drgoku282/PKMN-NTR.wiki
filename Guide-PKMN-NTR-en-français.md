@@ -183,10 +183,10 @@ Lorsque vous ouvrez cet outil, il affichera une interface similaire à celle de 
         * Contrôle du joystick : Déplace et maintien le joystick.
         * Pour relâcher le bouton/écran tactile/joystick, envoyez n'importe quel autre commande, ou envoyez la commande de relâchement pour chaque type.
 * Délai : Ne fait rien pendant un certain temps défini en utilisant le champ "Option" ("Option"), les unités sont en millisecondes.
-* Boucle : Cette commande ajoutera deux instructions à la liste et tout ce qui se trouve entre les deux sera répété un certain nombre de fois. De plus, afin d'avoir des boucles imbriquées, tous les blocs de boucles ont un numéro d'identification qui est utilisé pour les garder en mémoire. Le nombre de fois que les actions seront répétées est défini par le champ "Boucles" ('Loops"), et le numéro d'identification est défini par le champ 'Option" ("Option"). Le programme est assez intelligent pour vérifier si vous avez une autre boucle avec le même ID.
+* Boucle : Cette commande ajoutera deux instructions à la liste et tout ce qui se trouve entre les deux sera répété un certain nombre de fois. De plus, afin d'avoir des boucles imbriquées, tous les blocs de boucles ont un numéro d'identification qui est utilisé pour les garder en mémoire. Le nombre de fois que les actions seront répétées est défini par le champ "Boucles" ("Loops"), et le numéro d'identification est défini par le champ "Option" ("Option"). Le programme est assez intelligent pour vérifier si vous avez une autre boucle avec le même ID.
 Vous pouvez également organiser les instructions en utilisant les commandes suivantes :
 * Toute nouvelle instruction sera ajoutée à la fin de la liste, sauf si vous avez sélectionné une action dans la liste (surligné en bleu), dans ce cas la nouvelle commande sera insérée sous celle qui est sélectionnée.
-* Pour déplacer une action, sélectionnez-la et utilisez les boutons "Déplacer vers le haut" ("Move Up") et "Déplacer vers le bas" ("move Down").
+* Pour déplacer une action, sélectionnez-la et utilisez les boutons "Déplacer vers le haut" ("Move Up") et "Déplacer vers le bas" ("Move Down").
 * Pour supprimer une action de la liste, sélectionnez-la et appuyez sur le bouton "Supprimer" ("Remove").
 * Pour supprimer toutes les actions de la liste, cliquez sur le bouton "Effacer tout" ("Clear all").
 * Pour enregistrer le script sélectionné, appuyez sur le bouton "Enregistrer le script" ("Save Script") , l'emplacement par défaut est dans un dossier appelé "Scripts" situé dans le même dossier que l'application.
