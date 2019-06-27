@@ -1,5 +1,8 @@
-_Ceci est une traduction du Wiki original. Je n'ai pas contribué à la conception de PKMN-NTR._
+_Ceci est une traduction du [Wiki](https://github.com/drgoku282/PKMN-NTR/wiki) original. Je n'ai pas contribué à la conception de PKMN-NTR._
 _Seuls les images n'ont pas été traduites. Comme PKMN-NTR est en anglais, j'ai laissé entre guillemets et parenthèses l'équivalent dans PKMN-NTR de chacune des options traduites par moi._
+
+_This is a translation of the original [Wiki](https://github.com/drgoku282/PKMN-NTR/wiki). I didn't contribute to the conception of PKMN-NTR._
+_Only pictures weren't translated. As PKMN-NTR is in english, I left the equivalent in PKMN-NTR of each option translated between brackets and quotation marks._
 
 **Sommaire :** 
 * [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#pkmn-ntr)
