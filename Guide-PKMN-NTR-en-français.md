@@ -626,9 +626,9 @@ Tout ce qui figure sur cette liste est susceptible d'être modifié.
 
 **Je veux compiler le programme moi-même mais j'obtiens beaucoup d'erreurs/d'espaces de noms manquants/solution ne s'ouvre pas....**
 
-PKMN-NTR a PKHeX comme extension, vous devez avoir les deux fichiers sources afin de compiler l'application. Voir la page "[Compilation](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#compilation)" pour plus de détails.
+PKMN-NTR a PKHeX comme extension, vous devez avoir les deux fichiers sources afin de compiler l'application. Voir la page ["Compilation"](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#compilation) pour plus de détails.
 
 **J'ai trouvé un bug dans le programme, comment puis-je le signaler ?**
 
-La meilleure façon de rester au courant des bugs, suggestions, etc. est d'ouvrir un problème (https://github.com/drgoku282/PKMN-NTR/issues) dans le site. Vous pouvez également poster un message dans GBATemp (https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/). N'oubliez pas de garder le rapport si on vous le demande.
+La meilleure façon de rester au courant des bugs, suggestions, etc. est d'ouvrir un [problème](https://github.com/drgoku282/PKMN-NTR/issues) dans le site. Vous pouvez également poster un message dans GBATemp [ici](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/). N'oubliez pas de garder le rapport si on vous le demande.
 
