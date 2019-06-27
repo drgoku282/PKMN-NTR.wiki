@@ -617,7 +617,7 @@ Lancez le programme à partir d'une fenêtre de commande avec l'argument "-hax".
 
 **Je pense que vous pouvez implémenter une nouvelle fonctionnalité géniale dans le programme, comment puis-je vous contacter à part cela ?**
 
-N'hésitez pas à demander sur GBATemp 5[ici](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/) ou en ouvrant un problème sur ce site. Cependant, certaines fonctions ne seront pas implémentées car elles sont peu pratiques pour le programme (voir question suivante).
+N'hésitez pas à demander sur GBATemp [ici](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/) ou en ouvrant un problème sur ce site. Cependant, certaines fonctions ne seront pas implémentées car elles sont peu pratiques pour le programme (voir question suivante).
 
 **Quelles fonctionnalités ne seront pas implémentées ?**
 
