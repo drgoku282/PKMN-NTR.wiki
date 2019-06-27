@@ -36,7 +36,7 @@ Ce guide suppose que vous pouvez utiliser un CFW tout comme Luma3DS et que vous 
 4. Lancez NTR-CFW (Utilisez le mode3 pour les anciens 3DS sur les jeux de la 7G, cela peut prendre quelques essais si vous lancez avec InputRedirection).
 5. Pendant le jeu, activez le débogueur NTR en maintenant X et Y ensemble. (Ceci peut être fait automatiquement pour vous, si vous avez une version plus récente de BootNTR Selector)
 6. Ouvrez votre jeu, la version commerciale (physique) et la version numérique sont prises en charge.
-7. Allez au PSS / Place festival (voir la page [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Generation-7)  pour plus d'options).
+7. Allez au PSS / Place Festival (voir la page [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#7g) pour plus d'options).
 8. Connectez-vous à Internet. Alternativement, vous pouvez vous connecter pendant l'animation de l'écran titre / l'écran titre / écran de chargement du jeu ou dans le menu d'accueil lorsque le jeu est ouvert.
 9. Dans votre ordinateur, lancez PKMN-NTR.exe.
 10. Entrez l'adresse IP de votre Nintendo 3DS.
@@ -139,7 +139,7 @@ PKMN-NTR a des scripts pour effectuer certaines actions dans le jeu sans l'inter
 * Après un arrêt du bot, si les boutons de votre 3DS et/ou votre écran tactile ne fonctionnent pas, envoyez n'importe quelle commande à l'aide de l'outil "Télécommande" ("Remote Control") pour les corriger.
 
 Instructions pour tous les bots et télécommandes
-1. Téléchargez le CIA d'InputRedirection ici (https://github.com/Stary2001/InputRedirection/releases/tag/v1.3). Le PC client n'est pas nécessaire.
+1. Téléchargez le CIA d'InputRedirection [ici](https://github.com/Stary2001/InputRedirection/releases/tag/v1.3). Le PC client n'est pas nécessaire.
 2. Installez le CIA.
 3. Lancez NTR-CFW (Utilisez Mode3 si vous utilisez un jeu de la 7G sur une ancienne 3DS).
 4. Exécutez le CIA installée pour patcher le module HID.
@@ -466,12 +466,13 @@ Ce script déclenchera une rencontre avec un Pokémon et redémarrera le jeu (ou
 
 ## **Compilation**
 
-Depuis la version 3.0, PKMN-NTR utilise PKHeX.Core (https://github.com/kwsch/PKHeX) pour l'édition des Pokémon, le contrôle de légalité et d'autres fonctions. Aussi, à partir de la version 3.5, PKHeX.WinForms est utilisé pour la mise en page d'édition. Ces dépendances ont été ajoutées comme références de projet, ce qui rend ces composants indépendants de l'application. Cela signifie que vous pouvez maintenant utiliser les dernières modifications de PKHeX dans PKMN-NTR en mettant à jour le code source et en compilant de nouveau l'application.
+Depuis la version 3.0, PKMN-NTR utilise [PKHeX.Core](https://github.com/kwsch/PKHeX) pour l'édition des Pokémon, le contrôle de légalité et d'autres fonctions. Aussi, à partir de la version 3.5, PKHeX.WinForms est utilisé pour la mise en page d'édition. Ces dépendances ont été ajoutées comme références de projet, ce qui rend ces composants indépendants de l'application. Cela signifie que vous pouvez maintenant utiliser les dernières modifications de PKHeX dans PKMN-NTR en mettant à jour le code source et en compilant de nouveau l'application.
 Cependant, ce changement rend obligatoire d'avoir les sources PKHeX en plus des sources PKMN-NTR pour ouvrir le projet et le compiler.
 Dans "Visual Studio", si vous avez l'extension GitHub (https://visualstudio.github.com/) installée, vous pouvez facilement ajouter les deux sources dans la fenêtre "Team Explorer - Connect", allez simplement dans les dépôts Git locaux  ("local Git")et cloner les deux dépôts en utilisant les URL suivantes :
 * https://github.com/kwsch/PKHeX.git
 * https://github.com/drgoku282/PKMN-NTR.git
-Ou vous pouvez aller sur les pages PKMN-NTR (https://github.com/drgoku282/PKMN-NTR) et PKHeX (https://github.com/kwsch/PKHeX) sur GitHub, cliquer sur "Cloner" ("Clone") ou "Télécharger" ("Download") et sélectionner Ouvrir dans Visual Studio, il ouvrira l'application pour cloner le dépôt. Après avoir cloné les deux, vous pouvez ouvrir la solution PKMN-NTR et la compiler.
+
+Ou vous pouvez aller sur les pages [PKMN-NTR](https://github.com/drgoku282/PKMN-NTR) et [PKHeX](https://github.com/kwsch/PKHeX) sur GitHub, cliquer sur "Cloner" ("Clone") ou "Télécharger" ("Download") et sélectionner Ouvrir dans Visual Studio, il ouvrira l'application pour cloner le dépôt. Après avoir cloné les deux, vous pouvez ouvrir la solution PKMN-NTR et la compiler.
 A la fin, pour que PKMN-NTR reconnaisse le code source de PKHeX, la structure du dossier doit être la suivante :
 * Dossier parent commun (généralement le répertoire Source/Repos de votre dossier utilisateur).
     * PKMN-NTR
@@ -505,7 +506,7 @@ PKMN-NTR permet les changements pendant que le jeu est en cours d'exécution, ce
 
 **Ce programme a-t-il des prérequis ?**
 
-Oui, NET Framework 4.6 est nécessaire, Windows 10 utilisateurs l'ont déjà installé avec l'OS, Windows Vista, 7 et 8 utilisateurs peuvent le télécharger ici (https://www.microsoft.com/en-us/download/details.aspx?id=48130).
+Oui, NET Framework 4.6 est nécessaire, Windows 10 utilisateurs l'ont déjà installé avec l'OS, Windows Vista, 7 et 8 utilisateurs peuvent le télécharger [ici](https://www.microsoft.com/en-us/download/details.aspx?id=48130).
 
 **Quels sont les jeux compatibles ?**
 
@@ -521,7 +522,7 @@ La dernière mise à jour est obligatoire, sinon les bots ne fonctionneront pas.
 
 **Puis-je utiliser cette application avec un ordinateur Mac ou Linux ?**
 
-PKMN-NTR a été conçu dans un environnement Windows et je n'ai testé cette application que sur un ordinateur sous Windows 10. Cependant, il y a des rapports qui indiquent qu'il fonctionnera bien sur un ordinateur Mac/Linux utilisant Mono, vous pouvez demander de l'aide dans GBATemp (https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/).
+PKMN-NTR a été conçu dans un environnement Windows et je n'ai testé cette application que sur un ordinateur sous Windows 10. Cependant, il y a des rapports qui indiquent qu'il fonctionnera bien sur un ordinateur Mac/Linux utilisant Mono, vous pouvez demander de l'aide dans GBATemp [ici](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/).
 
 _Remarque du traducteur : "J'utilise "Wine" pour lancer les logiciels fait pour Windows sur Mac."_
 
@@ -563,21 +564,24 @@ La valeur d'ID indiquée dans votre Passeport Formateur est générée à partir
 
 **Comment utiliser un bot ? Quels sont les bots disponibles ?**
 
-Voir cette page (https://github.com/drgoku282/PKMN-NTR/wiki/Bots) du wiki pour les instructions générales. Si vous cherchez ou des instructions spécifiques pour chaque bot voir :
+Voir [cette page](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bots) du wiki pour les instructions générales. Si vous cherchez ou des instructions spécifiques pour chaque bot voir :
 
 **Bot d'élevage ("Breeding bot")**
 
 [6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-6g) ("Generation 6")
+
 [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-d%C3%A9levage-7g) ("Generation 7")
 
 **Bot d'Échange Miracle ("Wonder Trade bot")**
 
 [6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-6g) ("Generation 6")
+
 [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-%C3%A9change-miracle-7g) ("Generation 7")
 
 Bot de Soft-reset ("Soft-reset bot")
 
 [6G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-6g) ("Generation 6")
+
 [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-7g) ("Generation 7")
 
 Si vous avez besoin d'instructions pour construire un filtre à utiliser avec les bots d'élevage et de Soft-Reset, consultez [cette âge](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres). Vous pouvez également créer vos propres mini-bots en utilisant le "[Constructeur de Scripts](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#constructeur-de-scripts)" ("Script Builder").
@@ -622,7 +626,7 @@ Tout ce qui figure sur cette liste est susceptible d'être modifié.
 
 **Je veux compiler le programme moi-même mais j'obtiens beaucoup d'erreurs/d'espaces de noms manquants/solution ne s'ouvre pas....**
 
-PKMN-NTR a PKHeX comme extension, vous devez avoir les deux fichiers sources afin de compiler l'application. Voir la page "Compilation" (https://github.com/drgoku282/PKMN-NTR/wiki/Compilation) pour plus de détails.
+PKMN-NTR a PKHeX comme extension, vous devez avoir les deux fichiers sources afin de compiler l'application. Voir la page "[Compilation](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#compilation)" pour plus de détails.
 
 **J'ai trouvé un bug dans le programme, comment puis-je le signaler ?**
 
