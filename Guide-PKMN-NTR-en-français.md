@@ -437,13 +437,15 @@ Ce script déclenchera une rencontre avec un Pokémon et redémarrera le jeu (ou
 
 ![Event pokémon](http://i.imgur.com/LrUQGLW.png)
 
-￼* Type:0 ("Type:Null"): Prend en charge ce Pokémon de la même manière que les Pokémon événementiels, la différence est qu'il essaie d'appuyer sur plus de boutons car le dialogue de Gladio est plus long que les autres Pokémon événementiels. Avant de commencer : Assurez-vous que vous n'avez qu'un seul Pokémon dans votre équipe et que votre personnage est devant Gladio au Paradis Aether.
-* Tokos ("Tapus"): Pour Tokorico (après la revanche du Conseil 4), Tokopiyon, Tokotoro et Tokopisco. Avant de commencer : Assurez-vous d'être devant la statue, voir l'image ci-dessous comme référence.
+￼*Type:0 ("Type:Null"): Prend en charge ce Pokémon de la même manière que les Pokémon événementiels, la différence est qu'il essaie d'appuyer sur plus de boutons car le dialogue de Gladio est plus long que les autres Pokémon événementiels. Avant de commencer : Assurez-vous que vous n'avez qu'un seul Pokémon dans votre équipe et que votre personnage est devant Gladio au Paradis Aether.
+
+*Tokos ("Tapus"): Pour Tokorico (après la revanche du Conseil 4), Tokopiyon, Tokotoro et Tokopisco. Avant de commencer : Assurez-vous d'être devant la statue, voir l'image ci-dessous comme référence.
 
 ![Tapus](http://i.imgur.com/Gmm8SE1.png)
 
 *Pokémon sauvage ("Wild Pokémon"): prend en charge n'importe quel Pokémon sauvage, lorsque vous sélectionnez ce mode, il affichera une autre case pour choisir une espèce. Ce bot utilisera du miel pour attirer un Pokémon, vérifiera ses stats et les comparera avec le filtre chargé, il fuira le combat s'il n'y a aucune correspondance ou si l'espèce est incorrecte. Avant de commencer : Assurez-vous d'avoir mis "Miel" en haut de la liste des objets (voir l'image ci-dessous pour référence) et qu'il soit le dernier objet sélectionné. Vous pouvez le faire en sélectionnant l'objet "Miel" dans le menu, puis en appuyant uniquement sur le bouton B pour fermer tous les menus. Pour vérifier si c'est fait correctement, ouvrez le menu et appuyez sur le bouton A, si le "Miel" est utilisé, la configuration est correcte. Si vous ne mettez pas de "Miel" dans la première case de la liste des éléments, tout ce qui se trouve sur cette case sera remplacé par du 999 "Miel".
-* Ultra Chimères / Necrozma ("Ultra Beasts / Necrozma"): Une variante du bot ci-dessus, le timing est ajusté pour l'animation avant le combat et le dialogue qui apparaît après avoir fui la bataille. Avant de commencer : Assurez-vous d'avoir mis "Miel" en haut de la liste des objets (voir l'image ci-dessous comme référence) et qu'il soit le dernier objet sélectionné. Vous pouvez le faire en sélectionnant l'objet "Miel" dans le menu, puis en appuyant uniquement sur le bouton B pour fermer tous les menus. Pour vérifier si c'est fait correctement, ouvrez le menu et appuyez sur le bouton A, si le "Miel" est utilisé, la configuration est correcte. Si vous ne mettez pas de miel dans la première case de la liste des éléments, tout ce qui se trouve sur cet emplacement sera remplacé par 999 "Miel".
+
+*Ultra Chimères / Necrozma ("Ultra Beasts / Necrozma"): Une variante du bot ci-dessus, le timing est ajusté pour l'animation avant le combat et le dialogue qui apparaît après avoir fui la bataille. Avant de commencer : Assurez-vous d'avoir mis "Miel" en haut de la liste des objets (voir l'image ci-dessous comme référence) et qu'il soit le dernier objet sélectionné. Vous pouvez le faire en sélectionnant l'objet "Miel" dans le menu, puis en appuyant uniquement sur le bouton B pour fermer tous les menus. Pour vérifier si c'est fait correctement, ouvrez le menu et appuyez sur le bouton A, si le "Miel" est utilisé, la configuration est correcte. Si vous ne mettez pas de miel dans la première case de la liste des éléments, tout ce qui se trouve sur cet emplacement sera remplacé par 999 "Miel".
 
 ![Honey](http://i.imgur.com/m0iAwO6.png)
 
@@ -460,7 +462,7 @@ Ce script déclenchera une rencontre avec un Pokémon et redémarrera le jeu (ou
 
 **Problèmes connus**
 
-* Ce bot peut se crompre aléatoirement durant un écran noir après un Soft-Reset, ce problème semble provenir de NTR lui-même et ne peut être résolu.
+* Ce bot peut se rompre aléatoirement durant un écran noir après un Soft-Reset, ce problème semble provenir de NTR lui-même et ne peut être résolu.
 * La reconnexion après un Soft-Reset est basée sur le timing, veuillez signaler si le bot tente de se reconnecter avant que la scène d'animation de l'écran de titre ne commence.
 * Certains Pokémon événementiels (comme Goinfrex ou Magearna) peuvent être surnommés après réception, mais comme les données n'apparaissent qu'après avoir entré le surnom, le processus entier doit être sauté, cependant, il peut entrer parfois dans l'écran de surnommage mais le bot va essayer de sortir de celui-ci. Si vous voulez surnommer votre Pokémon événementiel ou qu'il le surnomme d'un certain nom, parlez au Spécialiste des Noms d'Ho'ohale ou déposez-les dans une boîte et surnommez-les avec l'application.
 
@@ -468,7 +470,7 @@ Ce script déclenchera une rencontre avec un Pokémon et redémarrera le jeu (ou
 
 Depuis la version 3.0, PKMN-NTR utilise [PKHeX.Core](https://github.com/kwsch/PKHeX) pour l'édition des Pokémon, le contrôle de légalité et d'autres fonctions. Aussi, à partir de la version 3.5, PKHeX.WinForms est utilisé pour la mise en page d'édition. Ces dépendances ont été ajoutées comme références de projet, ce qui rend ces composants indépendants de l'application. Cela signifie que vous pouvez maintenant utiliser les dernières modifications de PKHeX dans PKMN-NTR en mettant à jour le code source et en compilant de nouveau l'application.
 Cependant, ce changement rend obligatoire d'avoir les sources PKHeX en plus des sources PKMN-NTR pour ouvrir le projet et le compiler.
-Dans "Visual Studio", si vous avez l'extension GitHub (https://visualstudio.github.com/) installée, vous pouvez facilement ajouter les deux sources dans la fenêtre "Team Explorer - Connect", allez simplement dans les dépôts Git locaux  ("local Git")et cloner les deux dépôts en utilisant les URL suivantes :
+Dans "Visual Studio", si vous avez l'extension [GitHub](https://visualstudio.github.com/) d'installée, vous pouvez facilement ajouter les deux sources dans la fenêtre "Team Explorer - Connect", allez simplement dans les dépôts Git locaux  ("local Git")et cloner les deux dépôts en utilisant les URL suivantes :
 * https://github.com/kwsch/PKHeX.git
 * https://github.com/drgoku282/PKMN-NTR.git
 
@@ -612,7 +614,7 @@ Lancez le programme à partir d'une fenêtre de commande avec l'argument "-hax".
 
 **Je pense que vous pouvez implémenter une nouvelle fonctionnalité géniale dans le programme, comment puis-je vous contacter à part cela ?**
 
-N'hésitez pas à demander en GBATemp (https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/) ou en ouvrant un problème sur ce site. Cependant, certaines fonctions ne seront pas implémentées car elles sont peu pratiques pour le programme (voir question suivante).
+N'hésitez pas à demander sur GBATemp 5[ici](https://gbatemp.net/threads/pkmn-ntr-real-time-memory-editing-program-for-pokemon-games-wip.448588/) ou en ouvrant un problème sur ce site. Cependant, certaines fonctions ne seront pas implémentées car elles sont peu pratiques pour le programme (voir question suivante).
 
 **Quelles fonctionnalités ne seront pas implémentées ?**
 
