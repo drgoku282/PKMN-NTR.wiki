@@ -589,7 +589,7 @@ Bot de Soft-reset ("Soft-reset bot")
 
 [7G](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#bot-de-soft-reset-7g) ("Generation 7")
 
-Si vous avez besoin d'instructions pour construire un filtre à utiliser avec les bots d'élevage et de Soft-Reset, consultez [cette âge](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres). Vous pouvez également créer vos propres mini-bots en utilisant le "[Constructeur de Scripts](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#constructeur-de-scripts)" ("Script Builder").
+Si vous avez besoin d'instructions pour construire un filtre à utiliser avec les bots d'élevage et de Soft-Reset, consultez [cette page](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#filtres). Vous pouvez également créer vos propres mini-bots en utilisant le "[Constructeur de Scripts](https://github.com/drgoku282/PKMN-NTR/wiki/Guide-PKMN-NTR-en-fran%C3%A7ais#constructeur-de-scripts)" ("Script Builder").
 
 **Pourquoi le bot s'est-il arrêté de fonctionner soudainement ?**
 
