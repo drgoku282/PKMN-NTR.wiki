@@ -38,6 +38,6 @@ Steps to get it to work:
 
 10.) Run the bot and everything should work as designed!
 
-A common problem I've come across is that the bot will overshoot the Daycare person (I play with Pokémon X). If this happens juts nudge him back over to a place just before the daycare person. They should fix themselves and move to talk to the Daycare person.
+A common problem I've come across is that the bot will overshoot the Daycare person (I play with Pokémon X). If this happens just nudge him back over to a place just before the daycare person. They should fix themselves and move to talk to the Daycare person.
 
 Hopefully this helps anyone who wants automated breeding in a semi-still-relevant Pokémon game!
